@@ -1,0 +1,17 @@
+@prefix svg11: <https://hiltonroscoe.com/ns/gufo/svg11#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/svg11#clauses> a owl:Ontology ;
+    dc:title "gUFO-SVG 1.1 mapping clause manifest"@en ;
+    rdfs:comment "Leaf-clause enumeration. Numbers and headings only. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology. Clause 1.3 is a stop and is not a leaf."@en .
+
+svg11:Clause-svg2_5_11_5 a cov:Clause ;
+    cov:clauseNumber "svg2:5.11.5" ;
+    cov:clauseTitle "The tabindex attribute"@en ;
+    cov:isNormative true ;
+    cov:owningPhase "P1" ;
+    cov:isLeaf true ;
+    rdfs:label "svg2:5.11.5 The tabindex attribute"@en .

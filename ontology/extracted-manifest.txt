@@ -1,0 +1,695 @@
+FILE references/REC-SVG11-20110816.html
+SECTIONS
+pagetitle		Scalable Vector Graphics (SVG) 1.1 (Second Edition)
+pagesubtitle	pagetitle	W3C Recommendation  16 August 2011 
+abstract	pagetitle	Abstract
+status	pagetitle	Status of this document
+AvailableLanguages	status	Available languages
+minitoc	pagetitle	Table of Contents
+Acknowledgments	pagetitle	Acknowledgments
+chapter-expanded-toc		 Expanded Table of Contents
+chapter-intro		1 Introduction
+intro-toc	chapter-intro	Contents
+intro-AboutSVG	chapter-intro	1.1 About SVG
+intro-MIMEType	chapter-intro	1.2 SVG MIME type, file name extension and Macintosh file     type
+intro-NamespaceAndDTDIdentifiers	chapter-intro	1.3 SVG Namespace, Public Identifier and System     Identifier
+intro-W3CCompatibility	chapter-intro	1.4 Compatibility with Other Standards Efforts
+intro-Terminology	chapter-intro	1.5 Terminology
+intro-Definitions	chapter-intro	1.6 Definitions
+chapter-concepts		2 Concepts
+concepts-toc	chapter-concepts	Contents
+concepts-Intro	chapter-concepts	2.1 Explaining the name: SVG
+concepts-Scalable	concepts-Intro	Scalable
+concepts-Vector	concepts-Intro	Vector
+concepts-Graphics	concepts-Intro	Graphics
+concepts-XML	concepts-Intro	XML
+concepts-Namespace	concepts-Intro	Namespace
+concepts-Stylable	concepts-Intro	Stylable
+concepts-Concepts	chapter-concepts	2.2 Important SVG concepts
+concepts-GraphicalObjects	concepts-Concepts	Graphical Objects
+concepts-Symbols	concepts-Concepts	Symbols
+concepts-RasterEffects	concepts-Concepts	Raster Effects
+concepts-Fonts	concepts-Concepts	Fonts
+concepts-Animation	concepts-Concepts	Animation
+concepts-UsageOptions	chapter-concepts	2.3 Options for using SVG in Web pages
+chapter-render		3 Rendering Model
+render-toc	chapter-render	Contents
+render-Introduction	chapter-render	3.1 Introduction
+render-PaintersModel	chapter-render	3.2 The painters model
+render-RenderingOrder	chapter-render	3.3 Rendering Order
+render-Grouping	chapter-render	3.4 How groups are rendered
+render-Elements	chapter-render	3.5 How elements are rendered
+render-TypesOfGraphicsElements	chapter-render	3.6 Types of graphics elements
+render-PaintingShapesAndText	render-TypesOfGraphicsElements	3.6.1 Painting shapes and text
+render-PaintingRasterImages	render-TypesOfGraphicsElements	3.6.2 Painting raster images
+render-FilteringPaintRegions	chapter-render	3.7 Filtering painted regions
+render-ClippingMaskingObjectOpacity	chapter-render	3.8 Clipping, masking and object opacity
+render-ParentCompositing	chapter-render	3.9 Parent Compositing
+chapter-struct		5 Document Structure
+struct-toc	chapter-struct	Contents
+struct-NewDocument	chapter-struct	5.1 Defining an SVG document fragment: the  ‘svg’  element
+struct-NewDocumentOverview	struct-NewDocument	5.1.1 Overview
+struct-SVGElement	struct-NewDocument	5.1.2 The  ‘svg’  element
+struct-Groups	chapter-struct	5.2 Grouping: the  ‘g’  element
+struct-GroupsOverview	struct-Groups	5.2.1 Overview
+struct-GElement	struct-Groups	5.2.2 The  ‘g’  element
+struct-Head	chapter-struct	5.3 Defining content for reuse, and the  ‘defs’  element
+struct-Overview	struct-Head	5.3.1 Overview
+struct-DefsElement	struct-Head	5.3.2 The  ‘defs’  element
+struct-DescriptionAndTitleElements	chapter-struct	5.4 The  ‘desc’  and  ‘title’  elements
+struct-SymbolElement	chapter-struct	5.5 The  ‘symbol’  element
+struct-UseElement	chapter-struct	5.6 The  ‘use’  element
+struct-ImageElement	chapter-struct	5.7 The  ‘image’  element
+struct-ConditionalProcessing	chapter-struct	5.8 Conditional processing
+struct-ConditionalProcessingOverview	struct-ConditionalProcessing	5.8.1 Conditional processing overview
+struct-SwitchElement	struct-ConditionalProcessing	5.8.2 The  ‘switch’  element
+struct-ConditionalProcessingRequiredFeaturesAttribute	struct-ConditionalProcessing	5.8.3 The  ‘requiredFeatures’      attribute
+struct-ConditionalProcessingRequiredExtensionsAttribute	struct-ConditionalProcessing	5.8.4 The  ‘requiredExtensions’      attribute
+struct-ConditionalProcessingSystemLanguageAttribute	struct-ConditionalProcessing	5.8.5 The  ‘systemLanguage’  attribute
+struct-ApplicabilityOfTestAttributes	struct-ConditionalProcessing	5.8.6 Applicability of test attributes
+struct-ExternalResourcesRequired	chapter-struct	5.9 Specifying whether external resources are required for     proper rendering
+struct-CommonAttributes	chapter-struct	5.10 Common attributes
+struct-Core.attrib	struct-CommonAttributes	5.10.1 Attributes common to all elements:  ‘id’  and  ‘xml:base’ 
+struct-LangSpaceAttrs	struct-CommonAttributes	5.10.2 The  ‘xml:lang’  and      ‘xml:space’  attributes
+struct-DOMInterfaces	chapter-struct	5.11 DOM interfaces
+struct-InterfaceSVGDocument	struct-DOMInterfaces	5.11.1 Interface SVGDocument
+struct-InterfaceSVGSVGElement	struct-DOMInterfaces	5.11.2 Interface SVGSVGElement
+struct-InterfaceSVGGElement	struct-DOMInterfaces	5.11.3 Interface SVGGElement
+struct-InterfaceSVGDefsElement	struct-DOMInterfaces	5.11.4 Interface SVGDefsElement
+struct-InterfaceSVGDescElement	struct-DOMInterfaces	5.11.5 Interface SVGDescElement
+struct-InterfaceSVGTitleElement	struct-DOMInterfaces	5.11.6 Interface SVGTitleElement
+struct-InterfaceSVGSymbolElement	struct-DOMInterfaces	5.11.7 Interface SVGSymbolElement
+struct-InterfaceSVGUseElement	struct-DOMInterfaces	5.11.8 Interface SVGUseElement
+struct-InterfaceSVGElementInstance	struct-DOMInterfaces	5.11.9 Interface SVGElementInstance
+struct-InterfaceSVGElementInstanceList	struct-DOMInterfaces	5.11.10 Interface SVGElementInstanceList
+struct-InterfaceSVGImageElement	struct-DOMInterfaces	5.11.11 Interface SVGImageElement
+struct-InterfaceSVGSwitchElement	struct-DOMInterfaces	5.11.12 Interface SVGSwitchElement
+struct-InterfaceGetSVGDocument	struct-DOMInterfaces	5.11.13 Interface GetSVGDocument
+chapter-types		4 Basic Data Types and Interfaces
+types-toc	chapter-types	Contents
+types-syntax	chapter-types	4.1 Syntax
+types-BasicDataTypes	chapter-types	4.2 Basic data types
+types-Precision	chapter-types	4.3 Real number precision
+types-ColorKeywords	chapter-types	4.4 Recognized color keyword names
+types-BasicDOMInterfaces	chapter-types	4.5 Basic DOM interfaces
+types-InterfaceSVGElement	types-BasicDOMInterfaces	4.5.1 Interface SVGElement
+types-InterfaceSVGAnimatedBoolean	types-BasicDOMInterfaces	4.5.2 Interface SVGAnimatedBoolean
+types-InterfaceSVGAnimatedString	types-BasicDOMInterfaces	4.5.3 Interface SVGAnimatedString
+types-InterfaceSVGStringList	types-BasicDOMInterfaces	4.5.4 Interface SVGStringList
+types-InterfaceSVGAnimatedEnumeration	types-BasicDOMInterfaces	4.5.5 Interface SVGAnimatedEnumeration
+types-InterfaceSVGAnimatedInteger	types-BasicDOMInterfaces	4.5.6 Interface SVGAnimatedInteger
+types-InterfaceSVGNumber	types-BasicDOMInterfaces	4.5.7 Interface SVGNumber
+types-InterfaceSVGAnimatedNumber	types-BasicDOMInterfaces	4.5.8 Interface SVGAnimatedNumber
+types-InterfaceSVGNumberList	types-BasicDOMInterfaces	4.5.9 Interface SVGNumberList
+types-InterfaceSVGAnimatedNumberList	types-BasicDOMInterfaces	4.5.10 Interface SVGAnimatedNumberList
+types-InterfaceSVGLength	types-BasicDOMInterfaces	4.5.11 Interface SVGLength
+types-InterfaceSVGAnimatedLength	types-BasicDOMInterfaces	4.5.12 Interface SVGAnimatedLength
+types-InterfaceSVGLengthList	types-BasicDOMInterfaces	4.5.13 Interface SVGLengthList
+types-InterfaceSVGAnimatedLengthList	types-BasicDOMInterfaces	4.5.14 Interface SVGAnimatedLengthList
+types-InterfaceSVGAngle	types-BasicDOMInterfaces	4.5.15 Interface SVGAngle
+types-InterfaceSVGAnimatedAngle	types-BasicDOMInterfaces	4.5.16 Interface SVGAnimatedAngle
+types-InterfaceSVGColor	types-BasicDOMInterfaces	4.5.17 Interface SVGColor
+types-InterfaceSVGICCColor	types-BasicDOMInterfaces	4.5.18 Interface SVGICCColor
+types-InterfaceSVGRect	types-BasicDOMInterfaces	4.5.19 Interface SVGRect
+types-InterfaceSVGAnimatedRect	types-BasicDOMInterfaces	4.5.20 Interface SVGAnimatedRect
+types-InterfaceSVGUnitTypes	types-BasicDOMInterfaces	4.5.21 Interface SVGUnitTypes
+types-InterfaceSVGStylable	types-BasicDOMInterfaces	4.5.22 Interface SVGStylable
+types-InterfaceSVGLocatable	types-BasicDOMInterfaces	4.5.23 Interface SVGLocatable
+types-InterfaceSVGTransformable	types-BasicDOMInterfaces	4.5.24 Interface SVGTransformable
+types-InterfaceSVGTests	types-BasicDOMInterfaces	4.5.25 Interface SVGTests
+types-InterfaceSVGLangSpace	types-BasicDOMInterfaces	4.5.26 Interface SVGLangSpace
+types-InterfaceSVGExternalResourcesRequired	types-BasicDOMInterfaces	4.5.27 Interface SVGExternalResourcesRequired
+types-InterfaceSVGFitToViewBox	types-BasicDOMInterfaces	4.5.28 Interface SVGFitToViewBox
+types-InterfaceSVGZoomAndPan	types-BasicDOMInterfaces	4.5.29 Interface SVGZoomAndPan
+types-InterfaceSVGViewSpec	types-BasicDOMInterfaces	4.5.30 Interface SVGViewSpec
+types-InterfaceSVGURIReference	types-BasicDOMInterfaces	4.5.31 Interface SVGURIReference
+types-InterfaceSVGCSSRule	types-BasicDOMInterfaces	4.5.32 Interface SVGCSSRule
+types-InterfaceSVGRenderingIntent	types-BasicDOMInterfaces	4.5.33 Interface SVGRenderingIntent
+chapter-styling		6 Styling
+styling-toc	chapter-styling	Contents
+styling-SVGStylingProperties	chapter-styling	6.1 SVG's styling properties
+styling-StylingScenarios	chapter-styling	6.2 Usage scenarios for styling
+styling-AlternativesForStyling	chapter-styling	6.3 Alternative ways to specify styling properties
+styling-UsingPresentationAttributes	chapter-styling	6.4 Specifying properties using the presentation     attributes
+styling-StylingWithXSL	chapter-styling	6.5 Styling with XSL
+styling-StylingWithCSS	chapter-styling	6.6 Styling with CSS
+styling-CaseSensitivity	chapter-styling	6.7 Case sensitivity of property names and values
+styling-SVGUseOfCSS	chapter-styling	6.8 Facilities from CSS and XSL used by SVG
+styling-ReferencingExternalStyleSheets	chapter-styling	6.9 Referencing external style sheets
+styling-StyleElement	chapter-styling	6.10 The  ‘style’      element
+styling-ClassAttribute	chapter-styling	6.11 The  ‘class’      attribute
+styling-StyleAttribute	chapter-styling	6.12 The  ‘style’      attribute
+styling-DefaultStyleSheetLanguage	chapter-styling	6.13 Specifying the default style sheet language
+styling-Inheritance	chapter-styling	6.14 Property inheritance
+styling-Scope	chapter-styling	6.15 The scope/range of styles
+styling-UAStyleSheet	chapter-styling	6.16 User agent style sheet
+styling-AuralStyleSheets	chapter-styling	6.17 Aural style sheets
+styling-DOMInterfaces	chapter-styling	6.18 DOM interfaces
+styling-InterfaceSVGStyleElement	styling-DOMInterfaces	6.18.1 Interface SVGStyleElement
+chapter-coords		7 Coordinate Systems, Transformations and Units
+coords-toc	chapter-coords	Contents
+coords-Introduction	chapter-coords	7.1 Introduction
+coords-ViewportSpace	chapter-coords	7.2 The initial viewport
+coords-InitialCoordinateSystem	chapter-coords	7.3 The initial coordinate system
+coords-EstablishingANewUserSpace	chapter-coords	7.4 Coordinate system transformations
+coords-NestedTransformations	chapter-coords	7.5 Nested transformations
+coords-TransformAttribute	chapter-coords	7.6 The  ‘transform’      attribute
+coords-ViewBoxAttribute	chapter-coords	7.7 The  ‘viewBox’      attribute
+coords-PreserveAspectRatioAttribute	chapter-coords	7.8 The  ‘preserveAspectRatio’      attribute
+coords-EstablishingANewViewport	chapter-coords	7.9 Establishing a new viewport
+coords-Units	chapter-coords	7.10 Units
+coords-ObjectBoundingBoxUnits	chapter-coords	7.11 Object bounding box units
+coords-IntrinsicSizing	chapter-coords	7.12 Intrinsic sizing properties of the viewport of SVG content
+coords-GeographicCoordinates	chapter-coords	7.13 Geographic coordinate systems
+coords-SVGGlobalTransformAttribute	chapter-coords	7.14 The  ‘svg:transform’  attribute
+coords-DOMInterfaces	chapter-coords	7.15 DOM interfaces
+coords-InterfaceSVGPoint	coords-DOMInterfaces	7.15.1 Interface SVGPoint
+coords-InterfaceSVGPointList	coords-DOMInterfaces	7.15.2 Interface SVGPointList
+coords-InterfaceSVGMatrix	coords-DOMInterfaces	7.15.3 Interface SVGMatrix
+coords-InterfaceSVGTransform	coords-DOMInterfaces	7.15.4 Interface SVGTransform
+coords-InterfaceSVGTransformList	coords-DOMInterfaces	7.15.5 Interface SVGTransformList
+coords-InterfaceSVGAnimatedTransformList	coords-DOMInterfaces	7.15.6 Interface SVGAnimatedTransformList
+coords-InterfaceSVGPreserveAspectRatio	coords-DOMInterfaces	7.15.7 Interface SVGPreserveAspectRatio
+coords-InterfaceSVGAnimatedPreserveAspectRatio	coords-DOMInterfaces	7.15.8 Interface SVGAnimatedPreserveAspectRatio
+chapter-paths		8 Paths
+paths-toc	chapter-paths	Contents
+paths-Introduction	chapter-paths	8.1 Introduction
+paths-PathElement	chapter-paths	8.2 The  ‘path’  element
+paths-PathData	chapter-paths	8.3 Path data
+paths-PathDataGeneralInformation	paths-PathData	8.3.1 General information about path data
+paths-PathDataMovetoCommands	paths-PathData	8.3.2 The  "moveto"  commands
+paths-PathDataClosePathCommand	paths-PathData	8.3.3 The  "closepath"  command
+paths-PathDataLinetoCommands	paths-PathData	8.3.4 The  "lineto"  commands
+paths-PathDataCurveCommands	paths-PathData	8.3.5 The curve commands
+paths-PathDataCubicBezierCommands	paths-PathData	8.3.6 The cubic Bézier curve commands
+paths-PathDataQuadraticBezierCommands	paths-PathData	8.3.7 The quadratic Bézier curve commands
+paths-PathDataEllipticalArcCommands	paths-PathData	8.3.8 The elliptical arc curve commands
+paths-PathDataBNF	paths-PathData	8.3.9 The grammar for path data
+paths-DistanceAlongAPath	chapter-paths	8.4 Distance along a path
+paths-DOMInterfaces	chapter-paths	8.5 DOM interfaces
+paths-InterfaceSVGPathSeg	paths-DOMInterfaces	8.5.1 Interface SVGPathSeg
+paths-InterfaceSVGPathSegClosePath	paths-DOMInterfaces	8.5.2 Interface SVGPathSegClosePath
+paths-InterfaceSVGPathSegMovetoAbs	paths-DOMInterfaces	8.5.3 Interface SVGPathSegMovetoAbs
+paths-InterfaceSVGPathSegMovetoRel	paths-DOMInterfaces	8.5.4 Interface SVGPathSegMovetoRel
+paths-InterfaceSVGPathSegLinetoAbs	paths-DOMInterfaces	8.5.5 Interface SVGPathSegLinetoAbs
+paths-InterfaceSVGPathSegLinetoRel	paths-DOMInterfaces	8.5.6 Interface SVGPathSegLinetoRel
+paths-InterfaceSVGPathSegCurvetoCubicAbs	paths-DOMInterfaces	8.5.7 Interface SVGPathSegCurvetoCubicAbs
+paths-InterfaceSVGPathSegCurvetoCubicRel	paths-DOMInterfaces	8.5.8 Interface SVGPathSegCurvetoCubicRel
+paths-InterfaceSVGPathSegCurvetoQuadraticAbs	paths-DOMInterfaces	8.5.9 Interface SVGPathSegCurvetoQuadraticAbs
+paths-InterfaceSVGPathSegCurvetoQuadraticRel	paths-DOMInterfaces	8.5.10 Interface SVGPathSegCurvetoQuadraticRel
+paths-InterfaceSVGPathSegArcAbs	paths-DOMInterfaces	8.5.11 Interface SVGPathSegArcAbs
+paths-InterfaceSVGPathSegArcRel	paths-DOMInterfaces	8.5.12 Interface SVGPathSegArcRel
+paths-InterfaceSVGPathSegLinetoHorizontalAbs	paths-DOMInterfaces	8.5.13 Interface SVGPathSegLinetoHorizontalAbs
+paths-InterfaceSVGPathSegLinetoHorizontalRel	paths-DOMInterfaces	8.5.14 Interface SVGPathSegLinetoHorizontalRel
+paths-InterfaceSVGPathSegLinetoVerticalAbs	paths-DOMInterfaces	8.5.15 Interface SVGPathSegLinetoVerticalAbs
+paths-InterfaceSVGPathSegLinetoVerticalRel	paths-DOMInterfaces	8.5.16 Interface SVGPathSegLinetoVerticalRel
+paths-InterfaceSVGPathSegCurvetoCubicSmoothAbs	paths-DOMInterfaces	8.5.17 Interface SVGPathSegCurvetoCubicSmoothAbs
+paths-InterfaceSVGPathSegCurvetoCubicSmoothRel	paths-DOMInterfaces	8.5.18 Interface SVGPathSegCurvetoCubicSmoothRel
+paths-InterfaceSVGPathSegCurvetoQuadraticSmoothAbs	paths-DOMInterfaces	8.5.19 Interface SVGPathSegCurvetoQuadraticSmoothAbs
+paths-InterfaceSVGPathSegCurvetoQuadraticSmoothRel	paths-DOMInterfaces	8.5.20 Interface SVGPathSegCurvetoQuadraticSmoothRel
+paths-InterfaceSVGPathSegList	paths-DOMInterfaces	8.5.21 Interface SVGPathSegList
+paths-InterfaceSVGAnimatedPathData	paths-DOMInterfaces	8.5.22 Interface SVGAnimatedPathData
+paths-InterfaceSVGPathElement	paths-DOMInterfaces	8.5.23 Interface SVGPathElement
+chapter-shapes		9 Basic Shapes
+shapes-toc	chapter-shapes	Contents
+shapes-Introduction	chapter-shapes	9.1 Introduction
+shapes-RectElement	chapter-shapes	9.2 The  ‘rect’  element
+shapes-CircleElement	chapter-shapes	9.3 The  ‘circle’  element
+shapes-EllipseElement	chapter-shapes	9.4 The  ‘ellipse’  element
+shapes-LineElement	chapter-shapes	9.5 The  ‘line’  element
+shapes-PolylineElement	chapter-shapes	9.6 The  ‘polyline’  element
+shapes-PolygonElement	chapter-shapes	9.7 The  ‘polygon’  element
+shapes-PointsBNF	shapes-PolygonElement	9.7.1 The grammar for points specifications in  ‘polyline’  and  ‘polygon’  elements
+shapes-DOMInterfaces	chapter-shapes	9.8 DOM interfaces
+shapes-InterfaceSVGRectElement	shapes-DOMInterfaces	9.8.1 Interface SVGRectElement
+shapes-InterfaceSVGCircleElement	shapes-DOMInterfaces	9.8.2 Interface SVGCircleElement
+shapes-InterfaceSVGEllipseElement	shapes-DOMInterfaces	9.8.3 Interface SVGEllipseElement
+shapes-InterfaceSVGLineElement	shapes-DOMInterfaces	9.8.4 Interface SVGLineElement
+shapes-InterfaceSVGAnimatedPoints	shapes-DOMInterfaces	9.8.5 Interface SVGAnimatedPoints
+shapes-InterfaceSVGPolylineElement	shapes-DOMInterfaces	9.8.6 Interface SVGPolylineElement
+shapes-InterfaceSVGPolygonElement	shapes-DOMInterfaces	9.8.7 Interface SVGPolygonElement
+chapter-text		10 Text
+text-toc	chapter-text	Contents
+text-Introduction	chapter-text	10.1 Introduction
+text-CharactersAndGlyphs	chapter-text	10.2 Characters and their corresponding glyphs
+text-FontsTablesBaselines	chapter-text	10.3 Fonts, font tables and baselines
+text-TextElement	chapter-text	10.4 The  ‘text’  element
+text-TSpanElement	chapter-text	10.5 The  ‘tspan’  element
+text-TRefElement	chapter-text	10.6 The  ‘tref’  element
+text-TextLayout	chapter-text	10.7 Text layout
+text-TextLayoutIntroduction	text-TextLayout	10.7.1 Text layout introduction
+text-SettingInlineProgressionDirection	text-TextLayout	10.7.2 Setting the inline-progression-direction
+text-GlyphOrientation	text-TextLayout	10.7.3 Glyph orientation within a text run
+text-RelationshipWithBiDirectionality	text-TextLayout	10.7.4 Relationship with bidirectionality
+text-TextRenderingOrder	chapter-text	10.8 Text rendering order
+text-AlignmentProperties	chapter-text	10.9 Alignment properties
+text-TextAlignmentProperties	text-AlignmentProperties	10.9.1 Text alignment properties
+text-BaselineAlignmentProperties	text-AlignmentProperties	10.9.2 Baseline alignment properties
+text-FontPropertiesUsedBySVG	chapter-text	10.10 Font selection properties
+text-SpacingProperties	chapter-text	10.11 Spacing properties
+text-TextDecorationProperties	chapter-text	10.12 Text decoration
+text-TextOnAPath	chapter-text	10.13 Text on a path
+text-TextOnAPathIntroduction	text-TextOnAPath	10.13.1 Introduction to text on a path
+text-TextPathElement	text-TextOnAPath	10.13.2 The  ‘textPath’  element
+text-TextpathLayoutRules	text-TextOnAPath	10.13.3 Text on a path layout rules
+text-AlternateGlyphs	chapter-text	10.14 Alternate glyphs
+text-AltGlyphElement	text-AlternateGlyphs	10.14.1 The  ‘altGlyph’  element
+text-AlternateGlyphDefinitions	text-AlternateGlyphs	10.14.2 The  ‘altGlyphDef’ ,  ‘altGlyphItem’  and  ‘glyphRef’  elements
+text-WhiteSpace	chapter-text	10.15 White space handling
+text-TextSelection	chapter-text	10.16 Text selection and clipboard operations
+text-DOMInterfaces	chapter-text	10.17 DOM interfaces
+text-InterfaceSVGTextContentElement	text-DOMInterfaces	10.17.1 Interface SVGTextContentElement
+text-InterfaceSVGTextPositioningElement	text-DOMInterfaces	10.17.2 Interface SVGTextPositioningElement
+text-InterfaceSVGTextElement	text-DOMInterfaces	10.17.3 Interface SVGTextElement
+text-InterfaceSVGTSpanElement	text-DOMInterfaces	10.17.4 Interface SVGTSpanElement
+text-InterfaceSVGTRefElement	text-DOMInterfaces	10.17.5 Interface SVGTRefElement
+text-InterfaceSVGTextPathElement	text-DOMInterfaces	10.17.6 Interface SVGTextPathElement
+text-InterfaceSVGAltGlyphElement	text-DOMInterfaces	10.17.7 Interface SVGAltGlyphElement
+text-InterfaceSVGAltGlyphDefElement	text-DOMInterfaces	10.17.8 Interface SVGAltGlyphDefElement
+text-InterfaceSVGAltGlyphItemElement	text-DOMInterfaces	10.17.9 Interface SVGAltGlyphItemElement
+text-InterfaceSVGGlyphRefElement	text-DOMInterfaces	10.17.10 Interface SVGGlyphRefElement
+chapter-painting		11 Painting: Filling, Stroking and Marker Symbols
+painting-toc	chapter-painting	Contents
+painting-Introduction	chapter-painting	11.1 Introduction
+painting-SpecifyingPaint	chapter-painting	11.2 Specifying paint
+painting-FillProperties	chapter-painting	11.3 Fill Properties
+painting-StrokeProperties	chapter-painting	11.4 Stroke Properties
+painting-VisibilityControl	chapter-painting	11.5 Controlling visibility
+painting-Markers	chapter-painting	11.6 Markers
+painting-MarkersIntroduction	painting-Markers	11.6.1 Introduction
+painting-MarkerElement	painting-Markers	11.6.2 The  ‘marker’  element
+painting-MarkerProperties	painting-Markers	11.6.3 Marker properties
+painting-MarkerAlgorithm	painting-Markers	11.6.4 Details on how markers are rendered
+painting-RenderingProperties	chapter-painting	11.7 Rendering properties
+painting-ColorInterpolationProperties	painting-RenderingProperties	11.7.1 Color interpolation properties:  ‘color-interpolation’  and  ‘color-interpolation-filters’ 
+painting-ColorRenderingProperty	painting-RenderingProperties	11.7.2 The  ‘color-rendering’  property
+painting-ShapeRenderingProperty	painting-RenderingProperties	11.7.3 The  ‘shape-rendering’  property
+painting-TextRenderingProperty	painting-RenderingProperties	11.7.4 The  ‘text-rendering’  property
+painting-ImageRenderingProperty	painting-RenderingProperties	11.7.5 The  ‘image-rendering’  property
+painting-InheritanceOfPaintingProperties	chapter-painting	11.8 Inheritance of painting properties
+painting-DOMInterfaces	chapter-painting	11.9 DOM interfaces
+painting-InterfaceSVGPaint	painting-DOMInterfaces	11.9.1 Interface SVGPaint
+painting-InterfaceSVGMarkerElement	painting-DOMInterfaces	11.9.2 Interface SVGMarkerElement
+chapter-color		12 Color
+color-toc	chapter-color	Contents
+color-ColorIntroduction	chapter-color	12.1 Introduction
+color-ColorProperty	chapter-color	12.2 The  ‘color’  property
+color-ColorProfileDescriptions	chapter-color	12.3 Color profile descriptions
+color-ColorProfileDescriptionsOverview	color-ColorProfileDescriptions	12.3.1 Overview of color profile descriptions
+color-ColorProfileAlternatives	color-ColorProfileDescriptions	12.3.2 Alternative ways of defining a color profile description
+color-ColorProfileElement	color-ColorProfileDescriptions	12.3.3 The  ‘color-profile’  element
+color-ColorProfileAtRule	color-ColorProfileDescriptions	12.3.4 The CSS  @color-profile  rule
+color-ColorProfileProperty	color-ColorProfileDescriptions	12.3.5 The  ‘color-profile’  property
+color-DOMInterfaces	chapter-color	12.4 DOM interfaces
+color-InterfaceSVGColorProfileElement	color-DOMInterfaces	12.4.1 Interface SVGColorProfileElement
+color-InterfaceSVGColorProfileRule	color-DOMInterfaces	12.4.2 Interface SVGColorProfileRule
+chapter-pservers		13 Gradients and Patterns
+pservers-toc	chapter-pservers	Contents
+pservers-Introduction	chapter-pservers	13.1 Introduction
+pservers-Gradients	chapter-pservers	13.2 Gradients
+pservers-GradientsIntroduction	pservers-Gradients	13.2.1 Introduction
+pservers-LinearGradients	pservers-Gradients	13.2.2 Linear gradients
+pservers-RadialGradients	pservers-Gradients	13.2.3 Radial gradients
+pservers-GradientStops	pservers-Gradients	13.2.4 Gradient stops
+pservers-Patterns	chapter-pservers	13.3 Patterns
+pservers-DOMInterfaces	chapter-pservers	13.4 DOM interfaces
+pservers-InterfaceSVGGradientElement	pservers-DOMInterfaces	13.4.1 Interface SVGGradientElement
+pservers-InterfaceSVGLinearGradientElement	pservers-DOMInterfaces	13.4.2 Interface SVGLinearGradientElement
+pservers-InterfaceSVGRadialGradientElement	pservers-DOMInterfaces	13.4.3 Interface SVGRadialGradientElement
+pservers-InterfaceSVGStopElement	pservers-DOMInterfaces	13.4.4 Interface SVGStopElement
+pservers-InterfaceSVGPatternElement	pservers-DOMInterfaces	13.4.5 Interface SVGPatternElement
+chapter-masking		14 Clipping, Masking and Compositing
+masking-toc	chapter-masking	Contents
+masking-Introduction	chapter-masking	14.1 Introduction
+masking-SimpleAlphaBlending	chapter-masking	14.2 Simple alpha compositing
+masking-ClippingPaths	chapter-masking	14.3 Clipping paths
+masking-ClippingPathsIntro	masking-ClippingPaths	14.3.1 Introduction
+masking-InitialClippingPath	masking-ClippingPaths	14.3.2 The initial clipping path
+masking-OverflowAndClipProperties	masking-ClippingPaths	14.3.3 The  ‘overflow’  and  ‘clip’  properties
+masking-AutoClipAtViewportNotViewBox	masking-ClippingPaths	14.3.4 Clip to viewport vs. clip to  ‘viewBox’ 
+masking-EstablishingANewClippingPath	masking-ClippingPaths	14.3.5 Establishing a new clipping path: the  ‘clipPath’  element
+masking-clipPath-geometry	masking-ClippingPaths	14.3.6 Clipping paths, geometry, and pointer events
+masking-Masking	chapter-masking	14.4 Masking
+masking-ObjectAndGroupOpacityProperties	chapter-masking	14.5 Object and group opacity: the  ‘opacity’  property
+masking-DOMInterfaces	chapter-masking	14.6 DOM interfaces
+masking-InterfaceSVGClipPathElement	masking-DOMInterfaces	14.6.1 Interface SVGClipPathElement
+masking-InterfaceSVGMaskElement	masking-DOMInterfaces	14.6.2 Interface SVGMaskElement
+chapter-filters		15 Filter Effects
+filters-toc	chapter-filters	Contents
+filters-Introduction	chapter-filters	15.1 Introduction
+filters-AnExample	chapter-filters	15.2 An example
+filters-FilterElement	chapter-filters	15.3 The  ‘filter’  element
+filters-FilterProperty	chapter-filters	15.4 The  ‘filter’      property
+filters-FilterEffectsRegion	chapter-filters	15.5 Filter effects region
+filters-AccessingBackgroundImage	chapter-filters	15.6 Accessing the background image
+filters-FilterPrimitivesOverview	chapter-filters	15.7 Filter primitives overview
+filters-FilterPrimitivesOverviewIntro	filters-FilterPrimitivesOverview	15.7.1 Overview
+filters-CommonAttributes	filters-FilterPrimitivesOverview	15.7.2 Common attributes
+filters-FilterPrimitiveSubRegion	filters-FilterPrimitivesOverview	15.7.3 Filter primitive subregion
+filters-LightSourceDefinitions	chapter-filters	15.8 Light source elements and properties
+filters-LightSourceIntro	filters-LightSourceDefinitions	15.8.1 Introduction
+filters-feDistantLightElement	filters-LightSourceDefinitions	15.8.2 Light source  ‘feDistantLight’ 
+filters-fePointLightElement	filters-LightSourceDefinitions	15.8.3 Light source  ‘fePointLight’ 
+filters-feSpotLightElement	filters-LightSourceDefinitions	15.8.4 Light source  ‘feSpotLight’ 
+filters-LightingColorProperty	filters-LightSourceDefinitions	15.8.5 The  ‘lighting-color’  property
+filters-feBlendElement	chapter-filters	15.9 Filter primitive  ‘feBlend’ 
+filters-feColorMatrixElement	chapter-filters	15.10 Filter primitive  ‘feColorMatrix’ 
+filters-feComponentTransferElement	chapter-filters	15.11 Filter primitive  ‘feComponentTransfer’ 
+filters-feCompositeElement	chapter-filters	15.12 Filter primitive  ‘feComposite’ 
+filters-feConvolveMatrixElement	chapter-filters	15.13 Filter primitive  ‘feConvolveMatrix’ 
+filters-feDiffuseLightingElement	chapter-filters	15.14 Filter primitive  ‘feDiffuseLighting’ 
+filters-feDisplacementMapElement	chapter-filters	15.15 Filter primitive  ‘feDisplacementMap’ 
+filters-feFloodElement	chapter-filters	15.16 Filter primitive  ‘feFlood’ 
+filters-feGaussianBlurElement	chapter-filters	15.17 Filter primitive  ‘feGaussianBlur’ 
+filters-feImageElement	chapter-filters	15.18 Filter primitive  ‘feImage’ 
+filters-feMergeElement	chapter-filters	15.19 Filter primitive  ‘feMerge’ 
+filters-feMorphologyElement	chapter-filters	15.20 Filter primitive  ‘feMorphology’ 
+filters-feOffsetElement	chapter-filters	15.21 Filter primitive  ‘feOffset’ 
+filters-feSpecularLightingElement	chapter-filters	15.22 Filter primitive  ‘feSpecularLighting’ 
+filters-feTileElement	chapter-filters	15.23 Filter primitive  ‘feTile’ 
+filters-feTurbulenceElement	chapter-filters	15.24 Filter primitive  ‘feTurbulence’ 
+filters-DOMInterfaces	chapter-filters	15.25 DOM interfaces
+filters-InterfaceSVGFilterElement	filters-DOMInterfaces	15.25.1 Interface SVGFilterElement
+filters-InterfaceSVGFilterPrimitiveStandardAttributes	filters-DOMInterfaces	15.25.2 Interface SVGFilterPrimitiveStandardAttributes
+filters-InterfaceSVGFEBlendElement	filters-DOMInterfaces	15.25.3 Interface SVGFEBlendElement
+filters-InterfaceSVGFEColorMatrixElement	filters-DOMInterfaces	15.25.4 Interface SVGFEColorMatrixElement
+filters-InterfaceSVGFEComponentTransferElement	filters-DOMInterfaces	15.25.5 Interface SVGFEComponentTransferElement
+filters-InterfaceSVGComponentTransferFunctionElement	filters-DOMInterfaces	15.25.6 Interface SVGComponentTransferFunctionElement
+filters-InterfaceSVGFEFuncRElement	filters-DOMInterfaces	15.25.7 Interface SVGFEFuncRElement
+filters-InterfaceSVGFEFuncGElement	filters-DOMInterfaces	15.25.8 Interface SVGFEFuncGElement
+filters-InterfaceSVGFEFuncBElement	filters-DOMInterfaces	15.25.9 Interface SVGFEFuncBElement
+filters-InterfaceSVGFEFuncAElement	filters-DOMInterfaces	15.25.10 Interface SVGFEFuncAElement
+filters-InterfaceSVGFECompositeElement	filters-DOMInterfaces	15.25.11 Interface SVGFECompositeElement
+filters-InterfaceSVGFEConvolveMatrixElement	filters-DOMInterfaces	15.25.12 Interface SVGFEConvolveMatrixElement
+filters-InterfaceSVGFEDiffuseLightingElement	filters-DOMInterfaces	15.25.13 Interface SVGFEDiffuseLightingElement
+filters-InterfaceSVGFEDistantLightElement	filters-DOMInterfaces	15.25.14 Interface SVGFEDistantLightElement
+filters-InterfaceSVGFEPointLightElement	filters-DOMInterfaces	15.25.15 Interface SVGFEPointLightElement
+filters-InterfaceSVGFESpotLightElement	filters-DOMInterfaces	15.25.16 Interface SVGFESpotLightElement
+filters-InterfaceSVGFEDisplacementMapElement	filters-DOMInterfaces	15.25.17 Interface SVGFEDisplacementMapElement
+filters-InterfaceSVGFEFloodElement	filters-DOMInterfaces	15.25.18 Interface SVGFEFloodElement
+filters-InterfaceSVGFEGaussianBlurElement	filters-DOMInterfaces	15.25.19 Interface SVGFEGaussianBlurElement
+filters-InterfaceSVGFEImageElement	filters-DOMInterfaces	15.25.20 Interface SVGFEImageElement
+filters-InterfaceSVGFEMergeElement	filters-DOMInterfaces	15.25.21 Interface SVGFEMergeElement
+filters-InterfaceSVGFEMergeNodeElement	filters-DOMInterfaces	15.25.22 Interface SVGFEMergeNodeElement
+filters-InterfaceSVGFEMorphologyElement	filters-DOMInterfaces	15.25.23 Interface SVGFEMorphologyElement
+filters-InterfaceSVGFEOffsetElement	filters-DOMInterfaces	15.25.24 Interface SVGFEOffsetElement
+filters-InterfaceSVGFESpecularLightingElement	filters-DOMInterfaces	15.25.25 Interface SVGFESpecularLightingElement
+filters-InterfaceSVGFETileElement	filters-DOMInterfaces	15.25.26 Interface SVGFETileElement
+filters-InterfaceSVGFETurbulenceElement	filters-DOMInterfaces	15.25.27 Interface SVGFETurbulenceElement
+chapter-interact		16 Interactivity
+interact-toc	chapter-interact	Contents
+interact-Introduction	chapter-interact	16.1 Introduction
+interact-SVGEvents	chapter-interact	16.2 Complete list of supported events
+interact-UIEvents	chapter-interact	16.3 User interface events
+interact-PointerEvents	chapter-interact	16.4 Pointer events
+interact-pointer-processing	chapter-interact	16.5 Hit-testing and processing order for user interface events
+interact-hit-testing	interact-pointer-processing	16.5.1 Hit-testing
+interact-event-processing	interact-pointer-processing	16.5.2 Event processing
+interact-PointerEventsProperty	chapter-interact	16.6 The  ‘pointer-events’  property
+interact-EnableZoomAndPanControls	chapter-interact	16.7 Magnification and panning
+interact-Cursors	chapter-interact	16.8 Cursors
+interact-CursorIntro	interact-Cursors	16.8.1 Introduction to cursors
+interact-CursorProperty	interact-Cursors	16.8.2 The  ‘cursor’  property
+interact-CursorElement	interact-Cursors	16.8.3 The  ‘cursor’  element
+interact-DOMInterfaces	chapter-interact	16.9 DOM interfaces
+interact-InterfaceSVGCursorElement	interact-DOMInterfaces	16.9.1 Interface SVGCursorElement
+chapter-linking		17 Linking
+linking-toc	chapter-linking	Contents
+linking-IRIReference	chapter-linking	17.1 References
+linking-HeadOverview	linking-IRIReference	17.1.1 Overview
+linking-IRIandURI	linking-IRIReference	17.1.2 IRIs and URIs
+linking-IRIforms	linking-IRIReference	17.1.3 Syntactic forms: IRI and FuncIRI
+linking-processingIRI	linking-IRIReference	17.1.4 Processing of IRI references
+linking-xlinkRefAttrs	linking-IRIReference	17.1.5 IRI reference attributes
+linking-Links	chapter-linking	17.2 Links out of SVG content: the  ‘a’  element
+linking-LinksIntoSVG	chapter-linking	17.3 Linking into SVG content: IRI fragments and SVG views
+linking-IntroFragmentsViews	linking-LinksIntoSVG	17.3.1 Introduction: IRI fragments and SVG views
+linking-SVGFragmentIdentifiers	linking-LinksIntoSVG	17.3.2 SVG fragment identifiers
+linking-ViewElement	linking-LinksIntoSVG	17.3.3 Predefined views: the  ‘view’  element
+linking-ViewHighlight	linking-LinksIntoSVG	17.3.4 Highlighting views
+linking-DOMInterfaces	chapter-linking	17.4 DOM interfaces
+linking-InterfaceSVGAElement	linking-DOMInterfaces	17.4.1 Interface SVGAElement
+linking-InterfaceSVGViewElement	linking-DOMInterfaces	17.4.2 Interface SVGViewElement
+chapter-script		18 Scripting
+script-toc	chapter-script	Contents
+script-ScriptingLanguage	chapter-script	18.1 Specifying the scripting language
+script-DefaultScriptingLanguage	script-ScriptingLanguage	18.1.1 Specifying the default scripting language
+script-SpecifiedScriptingLanguage	script-ScriptingLanguage	18.1.2 Local declaration of a scripting language
+script-ScriptElement	chapter-script	18.2 The  ‘script’  element
+script-EventHandling	chapter-script	18.3 Event handling
+script-EventAttributes	chapter-script	18.4 Event attributes
+script-LoadEvent	script-EventAttributes	18.4.1 Event attribute for the SVGLoad event
+script-GraphicsEvents	script-EventAttributes	18.4.2 Event attributes on graphics and container elements
+script-DocumentEvents	script-EventAttributes	18.4.3 Document-level event attributes
+script-AnimationEvents	script-EventAttributes	18.4.4 Animation event attributes
+script-DOMInterfaces	chapter-script	18.5 DOM interfaces
+script-InterfaceSVGScriptElement	script-DOMInterfaces	18.5.1 Interface SVGScriptElement
+script-InterfaceSVGZoomEvent	script-DOMInterfaces	18.5.2 Interface SVGZoomEvent
+chapter-animate		19 Animation
+animate-toc	chapter-animate	Contents
+animate-Introduction	chapter-animate	19.1 Introduction
+animate-AnimationElements	chapter-animate	19.2 Animation elements
+animate-AnimationElementsIntro	animate-AnimationElements	19.2.1 Overview
+animate-RelationshipToSMILAnimation	animate-AnimationElements	19.2.2 Relationship to SMIL Animation
+animate-AnimationElementsExample	animate-AnimationElements	19.2.3 Animation elements example
+animate-TargetElement	animate-AnimationElements	19.2.4 Attributes to identify the target element for an animation
+animate-TargetAttributes	animate-AnimationElements	19.2.5 Attributes to identify the target attribute or property for an animation
+animate-Animation.nsexample	animate-AnimationElements	19.2.6 Animation with namespaces
+animate-complexDistances	animate-AnimationElements	19.2.7 Paced animation and complex types
+animate-TimingAttributes	animate-AnimationElements	19.2.8 Attributes to control the timing of the animation
+animate-ClockValueSyntax	animate-TimingAttributes	19.2.8.1 Clock values
+animate-ValueAttributes	animate-AnimationElements	19.2.9 Attributes that define animation values over time
+animate-AdditionAttributes	animate-AnimationElements	19.2.10 Attributes that control whether animations are additive
+animate-Inheritance	animate-AnimationElements	19.2.11 Inheritance
+animate-AnimateElement	animate-AnimationElements	19.2.12 The  ‘animate’  element
+animate-SetElement	animate-AnimationElements	19.2.13 The  ‘set’  element
+animate-AnimateMotionElement	animate-AnimationElements	19.2.14 The  ‘animateMotion’  element
+animate-AnimateColorElement	animate-AnimationElements	19.2.15 The  ‘animateColor’  element
+animate-AnimateTransformElement	animate-AnimationElements	19.2.16 The  ‘animateTransform’  element
+animate-AnimationAttributesAndProperties	animate-AnimationElements	19.2.17 Elements, attributes and properties that can be animated
+animate-DOMAnimationExample	chapter-animate	19.3 Animation using the SVG DOM
+animate-DOMInterfaces	chapter-animate	19.4 DOM interfaces
+animate-InterfaceElementTimeControl	animate-DOMInterfaces	19.4.1 Interface ElementTimeControl
+animate-InterfaceTimeEvent	animate-DOMInterfaces	19.4.2 Interface TimeEvent
+animate-InterfaceSVGAnimationElement	animate-DOMInterfaces	19.4.3 Interface SVGAnimationElement
+animate-InterfaceSVGAnimateElement	animate-DOMInterfaces	19.4.4 Interface SVGAnimateElement
+animate-InterfaceSVGSetElement	animate-DOMInterfaces	19.4.5 Interface SVGSetElement
+animate-InterfaceSVGAnimateMotionElement	animate-DOMInterfaces	19.4.6 Interface SVGAnimateMotionElement
+animate-InterfaceSVGMPathElement	animate-DOMInterfaces	19.4.7 Interface SVGMPathElement
+animate-InterfaceSVGAnimateColorElement	animate-DOMInterfaces	19.4.8 Interface SVGAnimateColorElement
+animate-InterfaceSVGAnimateTransformElement	animate-DOMInterfaces	19.4.9 Interface SVGAnimateTransformElement
+chapter-fonts		20 Fonts
+fonts-toc	chapter-fonts	Contents
+fonts-Introduction	chapter-fonts	20.1 Introduction
+fonts-SVGFontsOverview	chapter-fonts	20.2 Overview of SVG fonts
+fonts-FontElement	chapter-fonts	20.3 The  ‘font’  element
+fonts-GlyphElement	chapter-fonts	20.4 The  ‘glyph’  element
+fonts-MissingGlyphElement	chapter-fonts	20.5 The  ‘missing-glyph’  element
+fonts-GlyphSelectionRules	chapter-fonts	20.6 Glyph selection rules
+fonts-KernElements	chapter-fonts	20.7 The  ‘hkern’  and  ‘vkern’  elements
+fonts-FontDescriptions	chapter-fonts	20.8 Describing a font
+fonts-FontDescriptionsOverview	fonts-FontDescriptions	20.8.1 Overview of font descriptions
+fonts-FontDescriptionsAlternatives	fonts-FontDescriptions	20.8.2 Alternative ways for providing a font description
+fonts-FontFaceElement	fonts-FontDescriptions	20.8.3 The  ‘font-face’  element
+fonts-FontFaceSrcElement	fonts-FontDescriptions	20.8.4 The  ‘font-face-src’  element
+fonts-FontFaceURIElement	fonts-FontDescriptions	20.8.5 The  ‘font-face-uri’  and  ‘font-face-format’  elements
+fonts-FontFaceNameElement	fonts-FontDescriptions	20.8.6 The  ‘font-face-name’  element
+fonts-DOMInterfaces	chapter-fonts	20.9 DOM interfaces
+fonts-InterfaceSVGFontElement	fonts-DOMInterfaces	20.9.1 Interface SVGFontElement
+fonts-InterfaceSVGGlyphElement	fonts-DOMInterfaces	20.9.2 Interface SVGGlyphElement
+fonts-InterfaceSVGMissingGlyphElement	fonts-DOMInterfaces	20.9.3 Interface SVGMissingGlyphElement
+fonts-InterfaceSVGHKernElement	fonts-DOMInterfaces	20.9.4 Interface SVGHKernElement
+fonts-InterfaceSVGVKernElement	fonts-DOMInterfaces	20.9.5 Interface SVGVKernElement
+fonts-InterfaceSVGFontFaceElement	fonts-DOMInterfaces	20.9.6 Interface SVGFontFaceElement
+fonts-InterfaceSVGFontFaceSrcElement	fonts-DOMInterfaces	20.9.7 Interface SVGFontFaceSrcElement
+fonts-InterfaceSVGFontFaceUriElement	fonts-DOMInterfaces	20.9.8 Interface SVGFontFaceUriElement
+fonts-InterfaceSVGFontFaceFormatElement	fonts-DOMInterfaces	20.9.9 Interface SVGFontFaceFormatElement
+fonts-InterfaceSVGFontFaceNameElement	fonts-DOMInterfaces	20.9.10 Interface SVGFontFaceNameElement
+chapter-metadata		21 Metadata
+metadata-toc	chapter-metadata	Contents
+metadata-Introduction	chapter-metadata	21.1 Introduction
+metadata-MetadataElement	chapter-metadata	21.2 The  ‘metadata’  element
+metadata-Example	chapter-metadata	21.3 An example
+metadata-DOMInterfaces	chapter-metadata	21.4 DOM interfaces
+metadata-InterfaceSVGMetadataElement	metadata-DOMInterfaces	21.4.1 Interface SVGMetadataElement
+backward-BackwardsCompatibility		22 Backwards Compatibility
+chapter-extend		23 Extensibility
+extend-toc	chapter-extend	Contents
+extend-ForeignNamespaces	chapter-extend	23.1 Foreign namespaces and private data
+extend-EmbeddingForeignObjects	chapter-extend	23.2 Embedding foreign object types
+extend-ForeignObjectElement	chapter-extend	23.3 The  ‘foreignObject’  element
+extend-AnExample	chapter-extend	23.4 An example
+extend-PrivateElementsAndAttribute	chapter-extend	23.5 Adding private elements and attributes to the DTD
+extend-DOMInterfaces	chapter-extend	23.6 DOM interfaces
+extend-InterfaceSVGForeignObjectElement	extend-DOMInterfaces	23.6.1 Interface SVGForeignObjectElement
+chapter-svgdtd		Appendix A: Document Type Definition
+svgdtd-toc	chapter-svgdtd	Contents
+svgdtd-Introduction	chapter-svgdtd	A.1 Introduction
+svgdtd-Modularization	chapter-svgdtd	A.2 Modularization
+svgdtd-ElementAndAttributeCollections	svgdtd-Modularization	A.2.1 Element and attribute collections
+svgdtd-Profiling	svgdtd-Modularization	A.2.2 Profiling the SVG specification
+svgdtd-PracticalConsiderations	svgdtd-Modularization	A.2.3 Practical considerations
+svgdtd-DTD.1	chapter-svgdtd	A.3 SVG 1.1 module definitions and DTD implementations
+svgdtd-DTD.1.1	svgdtd-DTD.1	A.3.1 Modular Framework Module
+svgdtd-DTD.1.2	svgdtd-DTD.1	A.3.2 Datatypes Module
+svgdtd-DTD.1.3	svgdtd-DTD.1	A.3.3 Qualified Name Module
+svgdtd-DTD.1.4	svgdtd-DTD.1	A.3.4 Core Attribute Module
+svgdtd-DTD.1.5	svgdtd-DTD.1	A.3.5 Container Attribute Module
+svgdtd-DTD.1.6	svgdtd-DTD.1	A.3.6 Viewport Attribute Module
+svgdtd-DTD.1.7	svgdtd-DTD.1	A.3.7 Paint Attribute Module
+svgdtd-DTD.1.8	svgdtd-DTD.1	A.3.8 Basic Paint Attribute Module
+svgdtd-DTD.1.9	svgdtd-DTD.1	A.3.9 Paint Opacity Attribute Module
+svgdtd-DTD.1.10	svgdtd-DTD.1	A.3.10 Graphics Attribute Module
+svgdtd-DTD.1.11	svgdtd-DTD.1	A.3.11 Basic Graphics Attribute Module
+svgdtd-DTD.1.12	svgdtd-DTD.1	A.3.12 Document Events Attribute Module
+svgdtd-DTD.1.13	svgdtd-DTD.1	A.3.13 Graphical Element Events Attribute Module
+svgdtd-DTD.1.14	svgdtd-DTD.1	A.3.14 Animation Events Attribute Module
+svgdtd-DTD.1.15	svgdtd-DTD.1	A.3.15 XLink Attribute Module
+svgdtd-DTD.1.16	svgdtd-DTD.1	A.3.16 External Resources Attribute Module
+svgdtd-DTD.1.17	svgdtd-DTD.1	A.3.17 Structure Module
+svgdtd-DTD.1.18	svgdtd-DTD.1	A.3.18 Basic Structure Module
+svgdtd-DTD.1.19	svgdtd-DTD.1	A.3.19 Conditional Processing Module
+svgdtd-DTD.1.20	svgdtd-DTD.1	A.3.20 Image Module
+svgdtd-DTD.1.21	svgdtd-DTD.1	A.3.21 Style Module
+svgdtd-DTD.1.22	svgdtd-DTD.1	A.3.22 Shape Module
+svgdtd-DTD.1.23	svgdtd-DTD.1	A.3.23 Text Module
+svgdtd-DTD.1.24	svgdtd-DTD.1	A.3.24 Basic Text Module
+svgdtd-DTD.1.25	svgdtd-DTD.1	A.3.25 Marker Module
+svgdtd-DTD.1.26	svgdtd-DTD.1	A.3.26 Color Profile Module
+svgdtd-DTD.1.27	svgdtd-DTD.1	A.3.27 Gradient Module
+svgdtd-DTD.1.28	svgdtd-DTD.1	A.3.28 Pattern Module
+svgdtd-DTD.1.29	svgdtd-DTD.1	A.3.29 Clip Module
+svgdtd-DTD.1.30	svgdtd-DTD.1	A.3.30 Basic Clip Module
+svgdtd-DTD.1.31	svgdtd-DTD.1	A.3.31 Mask Module
+svgdtd-DTD.1.32	svgdtd-DTD.1	A.3.32 Filter Module
+svgdtd-DTD.1.33	svgdtd-DTD.1	A.3.33 Basic Filter Module
+svgdtd-DTD.1.34	svgdtd-DTD.1	A.3.34 Cursor Module
+svgdtd-DTD.1.35	svgdtd-DTD.1	A.3.35 Hyperlinking Module
+svgdtd-DTD.1.36	svgdtd-DTD.1	A.3.36 View Module
+svgdtd-DTD.1.37	svgdtd-DTD.1	A.3.37 Scripting Module
+svgdtd-DTD.1.38	svgdtd-DTD.1	A.3.38 Animation Module
+svgdtd-DTD.1.39	svgdtd-DTD.1	A.3.39 Font Module
+svgdtd-DTD.1.40	svgdtd-DTD.1	A.3.40 Basic Font Module
+svgdtd-DTD.1.41	svgdtd-DTD.1	A.3.41 Extensibility Module
+svgdtd-DTD.2	chapter-svgdtd	A.4 SVG 1.1 Document Type Definition
+svgdtd-DTD.2.1	svgdtd-DTD.2	A.4.1 SVG 1.1 DTD Driver
+svgdtd-DTD.2.2	svgdtd-DTD.2	A.4.2 SVG 1.1 Document Model
+svgdtd-DTD.2.3	svgdtd-DTD.2	A.4.3 SVG 1.1 Attribute Collection
+chapter-svgdom		Appendix B: SVG Document Object Model (DOM)
+svgdom-toc	chapter-svgdom	Contents
+svgdom-SVGDOMOverview	chapter-svgdom	B.1 SVG DOM overview
+svgdom-SVGObjectInitialization	svgdom-SVGDOMOverview	B.1.1 SVG DOM object initialization
+svgdom-ElementsInTheSVGDOM	chapter-svgdom	B.2 Elements in the SVG DOM
+svgdom-SVGDOMNamingConventions	chapter-svgdom	B.3 Naming conventions
+svgdom-ExceptionSVGException	chapter-svgdom	B.4 Exception SVGException
+svgdom-FeatureStrings	chapter-svgdom	B.5 Feature strings for the  hasFeature  method call
+svgdom-RelationshipWithDOM2Events	chapter-svgdom	B.6 Relationship with DOM Level 2 Events
+svgdom-RelationshipWithCSSOM	chapter-svgdom	B.7 Relationship with DOM Level 2 CSS
+svgdom-CSSDOMIntro	svgdom-RelationshipWithCSSOM	B.7.1 Introduction
+svgdom-CSSDOMFeaturesNoCSSSupport	svgdom-RelationshipWithCSSOM	B.7.2 User agents that do not support styling with CSS
+svgdom-CSSDOMFeaturesWithCSSSupport	svgdom-RelationshipWithCSSOM	B.7.3 User agents that support styling with CSS
+svgdom-ExtendedInterfaces	svgdom-RelationshipWithCSSOM	B.7.4 Extended interfaces
+svgdom-ReadOnlyNodes	chapter-svgdom	B.8 Read only nodes in the DOM
+svgdom-InvalidValues	chapter-svgdom	B.9 Invalid values
+chapter-idl		Appendix C: IDL Definitions
+chapter-java		Appendix D: Java Language Binding
+java-toc	chapter-java	Contents
+java-JavaBinding	chapter-java	D.1 The Java language binding
+java-UsingSVGWithJava	chapter-java	D.2 Using SVG with the Java language
+chapter-escript		Appendix E: ECMAScript Language Binding
+escript-toc	chapter-escript	Contents
+escript-Exceptions	chapter-escript	E.1 Exceptions
+escript-Constants	chapter-escript	E.2 Constants
+escript-Types	chapter-escript	E.3 Types
+escript-Objects	chapter-escript	E.4 Objects
+chapter-implnote		Appendix F: Implementation Requirements
+implnote-toc	chapter-implnote	Contents
+implnote-Introduction	chapter-implnote	F.1 Introduction
+implnote-ErrorProcessing	chapter-implnote	F.2 Error processing
+implnote-VersionControl	chapter-implnote	F.3 Version control
+implnote-RangeClamping	chapter-implnote	F.4 Clamping values which are restricted to a particular range
+implnote-PathElementImplementationNotes	chapter-implnote	F.5  ‘path’  element implementation notes
+implnote-ArcImplementationNotes	chapter-implnote	F.6 Elliptical arc implementation notes
+implnote-ArcSyntax	implnote-ArcImplementationNotes	F.6.1 Elliptical arc syntax
+implnote-ArcOutOfRangeParameters	implnote-ArcImplementationNotes	F.6.2 Out-of-range parameters
+implnote-ArcParameterizationAlternatives	implnote-ArcImplementationNotes	F.6.3 Parameterization alternatives
+implnote-ArcConversionCenterToEndpoint	implnote-ArcImplementationNotes	F.6.4 Conversion from center to endpoint parameterization
+implnote-ArcConversionEndpointToCenter	implnote-ArcImplementationNotes	F.6.5 Conversion from endpoint to center parameterization
+implnote-ArcCorrectionOutOfRangeRadii	implnote-ArcImplementationNotes	F.6.6 Correction of out-of-range radii
+implnote-TextSelectionImplementationNotes	chapter-implnote	F.7 Text selection implementation notes
+implnote-PrintingImplementationNotes	chapter-implnote	F.8 Printing implementation notes
+chapter-conform		Appendix G: Conformance Criteria
+conform-toc	chapter-conform	Contents
+conform-Introduction	chapter-conform	G.1 Introduction
+conform-ConformingSVGDocuments	chapter-conform	G.2 Conforming SVG Document Fragments
+conform-ConformingSVGStandAloneFiles	chapter-conform	G.3 Conforming SVG Stand-Alone Files
+conform-ConformingSVGGenerators	chapter-conform	G.4 Conforming SVG Generators
+conform-ConformingSVGServers	chapter-conform	G.5 Conforming SVG Servers
+conform-ConformingSVGDOMSubtree	chapter-conform	G.6 Conforming SVG DOM Subtree
+conform-ConformingSVGInterpreters	chapter-conform	G.7 Conforming SVG Interpreters
+conform-ConformingSVGViewers	chapter-conform	G.8 Conforming SVG Viewers
+chapter-access		Appendix H: Accessibility Support
+access-toc	chapter-access	Contents
+access-AccessibilityAndSVG	chapter-access	H.1 WAI Accessibility Guidelines
+access-SVGAccessibilityGuidelines	chapter-access	H.2 SVG Content Accessibility Guidelines
+chapter-i18n		Appendix I: Internationalization Support
+i18n-toc	chapter-i18n	Contents
+i18n-Intro	chapter-i18n	I.1 Introduction
+i18n-InternationalizationAndSVG	chapter-i18n	I.2 Internationalization and SVG
+i18n-SVGInternationalizationGuidelines	chapter-i18n	I.3 SVG Internationalization Guidelines
+chapter-minimize		Appendix J: Minimizing SVG File Sizes
+chapter-refs		Appendix K: References
+refs-toc	chapter-refs	Contents
+refs-NormativeReferences	chapter-refs	K.1 Normative references
+refs-InformativeReferences	chapter-refs	K.2 Informative references
+chapter-eltindex		Appendix L: Element Index
+chapter-attindex		Appendix M: Attribute Index
+attindex-toc	chapter-attindex	Contents
+attindex-RegularAttributes	chapter-attindex	M.1 Regular attributes
+attindex-PresentationAttributes	chapter-attindex	M.2 Presentation attributes
+chapter-propidx		Appendix N: Property Index
+chapter-feature		Appendix O: Feature Strings
+feature-toc	chapter-feature	Contents
+feature-Introducation	chapter-feature	O.1 Introduction
+feature-SVG11FeatureStrings	chapter-feature	O.2 SVG 1.1 feature strings
+feature-SVG10FeatureStrings	chapter-feature	O.3 SVG 1.0 feature strings
+mimereg-mimereg		Appendix P: Media Type Registration for image/svg+xml
+mimereg-toc	mimereg-mimereg	Contents
+mimereg-mime-intro	mimereg-mimereg	P.1  Introduction 
+mimereg-mime-registration	mimereg-mimereg	P.2  Registration of media type image/svg+xml 
+chapter-changes		Appendix Q: Changes
+PRODUCTIONS
+PROVISIONS
+intro-Terminology	MUST	Within this specification, the key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" are to be interpreted as described in Key words for use in RFCs to Indicate Requirement Levels [ RFC2119 ].
+struct-ConditionalProcessingSystemLanguageAttribute	MAY	Multiple languages MAY be listed for content that is intended for multiple audiences.
+svgdtd-DTD.1.15	REQUIRED	--> <!ENTITY % SVG.XLink.extra.attrib "" > <!ENTITY % SVG.XLink.attrib "%XLINK.xmlns.attrib; %XLINK.pfx;type ( simple ) #FIXED 'simple' %XLINK.pfx;href %URI.datatype; #IMPLIED %XLINK.pfx;role %URI.datatype; #IMPLIED %XLINK.pfx;arcrole %URI.datatype; #IMPLIED %XLINK.pfx;title CDATA #IMPLIED %XLINK.pfx;show ( other ) 'other' %XLINK.pfx;actuate ( onLoad ) #FIXED 'onLoad' %SVG.XLink.extra.attrib;" > <!ENTITY % SVG.XLinkRequired.extra.attrib "" > <!ENTITY % SVG.XLinkRequired.attrib "%XLINK.xmlns.attrib; %XLINK.pfx;type ( simple ) #FIXED 'simple' %XLINK.pfx;href %URI.datatype; #REQUIRED %XLINK.pfx;role %URI.datatype; #IMPLIED %XLINK.pfx;arcrole %URI.datatype; #IMPLIED %XLINK.pfx;title CDATA #IMPLIED %XLINK.pfx;show ( other ) 'other' %XLINK.pfx;actuate ( onLoad ) #FIXED 'onLoad' %SVG.XLinkRequired.extra.attrib;" > <!ENTITY % SVG.XLinkEmbed.extra.attrib "" > <!ENTITY % SVG.XLinkEmbed.attrib "%XLINK.xmlns.attrib; %XLINK.pfx;type ( simple ) #FIXED 'simple' %XLINK.pfx;href %URI.datatype; #REQUIRED %XLINK.pfx;role %URI.datatype; #IMPLIED %XLINK.pfx;arcrole %URI.datatype; #IMPLIED %XLINK.pfx;title CDATA #IMPLIED %XLINK.pfx;show ( embed ) 'embed' %XLINK.pfx;actuate ( onLoad ) #FIXED 'onLoad' %SVG.XLinkEmbed.extra.attrib;" > <!ENTITY % SVG.XLinkReplace.extra.attrib "" > <!ENTITY % SVG.XLinkReplace.attrib "%XLINK.xmlns.attrib; %XLINK.pfx;type ( simple ) #FIXED 'simple' %XLINK.pfx;href %URI.datatype; #REQUIRED %XLINK.pfx;role %URI.datatype; #IMPLIED %XLINK.pfx;arcrole %URI.datatype; #IMPLIED %XLINK.pfx;title CDATA #IMPLIED %XLINK.pfx;show ( new | replace ) 'replace' %XLINK.pfx;actuate ( onRequest ) #FIXED 'onRequest' %SVG.XLinkReplace.extra.attrib;" > <!-- end of svg-xlink-attrib.mod -->
+svgdtd-DTD.1.20	REQUIRED	--> <!ENTITY % SVG.image.extra.content "" > <!ENTITY % SVG.image.element "INCLUDE" > <![%SVG.image.element;[ <!ENTITY % SVG.image.content "( %SVG.Description.class; | %SVG.Animation.class; %SVG.image.extra.content; )*" > <!ELEMENT %SVG.image.qname; %SVG.image.content; > <!-- end of SVG.image.element -->]]> <!ENTITY % SVG.image.attlist "INCLUDE" > <![%SVG.image.attlist;[ <!ATTLIST %SVG.image.qname; %SVG.Core.attrib; %SVG.Conditional.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.GraphicalEvents.attrib; %SVG.XLinkEmbed.attrib; %SVG.External.attrib; x %Coordinate.datatype; #IMPLIED y %Coordinate.datatype; #IMPLIED width %Length.datatype; #REQUIRED height %Length.datatype; #REQUIRED preserveAspectRatio %PreserveAspectRatioSpec.datatype; 'xMidYMid meet' transform %TransformList.datatype; #IMPLIED > <!-- end of SVG.image.attlist -->]]> <!-- end of svg-image.mod -->
+svgdtd-DTD.1.21	REQUIRED	--> <!ENTITY % SVG.style.extra.content "" > <!ENTITY % SVG.style.element "INCLUDE" > <![%SVG.style.element;[ <!ENTITY % SVG.style.content "( #PCDATA %SVG.style.extra.content; )*" > <!ELEMENT %SVG.style.qname; %SVG.style.content; > <!-- end of SVG.style.element -->]]> <!ENTITY % SVG.style.attlist "INCLUDE" > <![%SVG.style.attlist;[ <!ATTLIST %SVG.style.qname; xml:space ( preserve ) #FIXED 'preserve' %SVG.id.attrib; %SVG.base.attrib; %SVG.lang.attrib; %SVG.Core.extra.attrib; type %ContentType.datatype; #REQUIRED media %MediaDesc.datatype; #IMPLIED title %Text.datatype; #IMPLIED > <!-- end of SVG.style.attlist -->]]> <!-- end of svg-style.mod -->
+svgdtd-DTD.1.22	REQUIRED	--> <!ENTITY % SVG.path.extra.content "" > <!ENTITY % SVG.path.element "INCLUDE" > <![%SVG.path.element;[ <!ENTITY % SVG.path.content "( %SVG.Description.class; | %SVG.Animation.class; %SVG.path.extra.content; )*" > <!ELEMENT %SVG.path.qname; %SVG.path.content; > <!-- end of SVG.path.element -->]]> <!ENTITY % SVG.path.attlist "INCLUDE" > <![%SVG.path.attlist;[ <!ATTLIST %SVG.path.qname; %SVG.Core.attrib; %SVG.Conditional.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.GraphicalEvents.attrib; %SVG.External.attrib; d %PathData.datatype; #REQUIRED pathLength %Number.datatype; #IMPLIED transform %TransformList.datatype; #IMPLIED > <!-- end of SVG.path.attlist -->]]> <!-- rect: Rectangle Element ...........................
+svgdtd-DTD.1.22	REQUIRED	--> <!ENTITY % SVG.rect.extra.content "" > <!ENTITY % SVG.rect.element "INCLUDE" > <![%SVG.rect.element;[ <!ENTITY % SVG.rect.content "( %SVG.Description.class; | %SVG.Animation.class; %SVG.rect.extra.content; )*" > <!ELEMENT %SVG.rect.qname; %SVG.rect.content; > <!-- end of SVG.rect.element -->]]> <!ENTITY % SVG.rect.attlist "INCLUDE" > <![%SVG.rect.attlist;[ <!ATTLIST %SVG.rect.qname; %SVG.Core.attrib; %SVG.Conditional.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.GraphicalEvents.attrib; %SVG.External.attrib; x %Coordinate.datatype; #IMPLIED y %Coordinate.datatype; #IMPLIED width %Length.datatype; #REQUIRED height %Length.datatype; #REQUIRED rx %Length.datatype; #IMPLIED ry %Length.datatype; #IMPLIED transform %TransformList.datatype; #IMPLIED > <!-- end of SVG.rect.attlist -->]]> <!-- circle: Circle Element ............................
+svgdtd-DTD.1.22	REQUIRED	--> <!ENTITY % SVG.circle.extra.content "" > <!ENTITY % SVG.circle.element "INCLUDE" > <![%SVG.circle.element;[ <!ENTITY % SVG.circle.content "( %SVG.Description.class; | %SVG.Animation.class; %SVG.circle.extra.content; )*" > <!ELEMENT %SVG.circle.qname; %SVG.circle.content; > <!-- end of SVG.circle.element -->]]> <!ENTITY % SVG.circle.attlist "INCLUDE" > <![%SVG.circle.attlist;[ <!ATTLIST %SVG.circle.qname; %SVG.Core.attrib; %SVG.Conditional.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.GraphicalEvents.attrib; %SVG.External.attrib; cx %Coordinate.datatype; #IMPLIED cy %Coordinate.datatype; #IMPLIED r %Length.datatype; #REQUIRED transform %TransformList.datatype; #IMPLIED > <!-- end of SVG.circle.attlist -->]]> <!-- line: Line Element ................................
+svgdtd-DTD.1.22	REQUIRED	--> <!ENTITY % SVG.ellipse.extra.content "" > <!ENTITY % SVG.ellipse.element "INCLUDE" > <![%SVG.ellipse.element;[ <!ENTITY % SVG.ellipse.content "( %SVG.Description.class; | %SVG.Animation.class; %SVG.ellipse.extra.content; )*" > <!ELEMENT %SVG.ellipse.qname; %SVG.ellipse.content; > <!-- end of SVG.ellipse.element -->]]> <!ENTITY % SVG.ellipse.attlist "INCLUDE" > <![%SVG.ellipse.attlist;[ <!ATTLIST %SVG.ellipse.qname; %SVG.Core.attrib; %SVG.Conditional.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.GraphicalEvents.attrib; %SVG.External.attrib; cx %Coordinate.datatype; #IMPLIED cy %Coordinate.datatype; #IMPLIED rx %Length.datatype; #REQUIRED ry %Length.datatype; #REQUIRED transform %TransformList.datatype; #IMPLIED > <!-- end of SVG.ellipse.attlist -->]]> <!-- polyline: Polyline Element ........................
+svgdtd-DTD.1.22	REQUIRED	--> <!ENTITY % SVG.polyline.extra.content "" > <!ENTITY % SVG.polyline.element "INCLUDE" > <![%SVG.polyline.element;[ <!ENTITY % SVG.polyline.content "( %SVG.Description.class; | %SVG.Animation.class; %SVG.polyline.extra.content; )*" > <!ELEMENT %SVG.polyline.qname; %SVG.polyline.content; > <!-- end of SVG.polyline.element -->]]> <!ENTITY % SVG.polyline.attlist "INCLUDE" > <![%SVG.polyline.attlist;[ <!ATTLIST %SVG.polyline.qname; %SVG.Core.attrib; %SVG.Conditional.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.GraphicalEvents.attrib; %SVG.External.attrib; points %Points.datatype; #REQUIRED transform %TransformList.datatype; #IMPLIED > <!-- end of SVG.polyline.attlist -->]]> <!-- polygon: Polygon Element ..........................
+svgdtd-DTD.1.22	REQUIRED	--> <!ENTITY % SVG.polygon.extra.content "" > <!ENTITY % SVG.polygon.element "INCLUDE" > <![%SVG.polygon.element;[ <!ENTITY % SVG.polygon.content "( %SVG.Description.class; | %SVG.Animation.class; %SVG.polygon.extra.content; )*" > <!ELEMENT %SVG.polygon.qname; %SVG.polygon.content; > <!-- end of SVG.polygon.element -->]]> <!ENTITY % SVG.polygon.attlist "INCLUDE" > <![%SVG.polygon.attlist;[ <!ATTLIST %SVG.polygon.qname; %SVG.Core.attrib; %SVG.Conditional.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.GraphicalEvents.attrib; %SVG.External.attrib; points %Points.datatype; #REQUIRED transform %TransformList.datatype; #IMPLIED > <!-- end of SVG.polygon.attlist -->]]> <!-- end of svg-shape.mod -->
+svgdtd-DTD.1.26	REQUIRED	--> <!ENTITY % SVG.color-profile.extra.content "" > <!ENTITY % SVG.color-profile.element "INCLUDE" > <![%SVG.color-profile.element;[ <!ENTITY % SVG.color-profile.content "( %SVG.Description.class; %SVG.color-profile.extra.content; )*" > <!ELEMENT %SVG.color-profile.qname; %SVG.color-profile.content; > <!-- end of SVG.color-profile.element -->]]> <!ENTITY % SVG.color-profile.attlist "INCLUDE" > <![%SVG.color-profile.attlist;[ <!ATTLIST %SVG.color-profile.qname; %SVG.Core.attrib; %SVG.XLink.attrib; local CDATA #IMPLIED name CDATA #REQUIRED rendering-intent ( auto | perceptual | relative-colorimetric | saturation | absolute-colorimetric ) 'auto' > <!-- end of SVG.color-profile.attlist -->]]> <!-- end of svg-profile.mod -->
+svgdtd-DTD.1.27	REQUIRED	--> <!ENTITY % SVG.stop.extra.content "" > <!ENTITY % SVG.stop.element "INCLUDE" > <![%SVG.stop.element;[ <!ENTITY % SVG.stop.content "( %SVG.animate.qname; | %SVG.set.qname; | %SVG.animateColor.qname; %SVG.stop.extra.content; )*" > <!ELEMENT %SVG.stop.qname; %SVG.stop.content; > <!-- end of SVG.stop.element -->]]> <!ENTITY % SVG.stop.attlist "INCLUDE" > <![%SVG.stop.attlist;[ <!ATTLIST %SVG.stop.qname; %SVG.Core.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; offset %NumberOrPercentage.datatype; #REQUIRED > <!-- end of SVG.stop.attlist -->]]> <!-- end of svg-gradient.mod -->
+svgdtd-DTD.1.32	REQUIRED	--> <!ENTITY % SVG.feBlend.extra.content "" > <!ENTITY % SVG.feBlend.element "INCLUDE" > <![%SVG.feBlend.element;[ <!ENTITY % SVG.feBlend.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feBlend.extra.content; )*" > <!ELEMENT %SVG.feBlend.qname; %SVG.feBlend.content; > <!-- end of SVG.feBlend.element -->]]> <!ENTITY % SVG.feBlend.attlist "INCLUDE" > <![%SVG.feBlend.attlist;[ <!ATTLIST %SVG.feBlend.qname; %SVG.Core.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.FilterPrimitiveWithIn.attrib; in2 CDATA #REQUIRED mode ( normal | multiply | screen | darken | lighten ) 'normal' > <!-- end of SVG.feBlend.attlist -->]]> <!-- feColorMatrix: Filter Effect Color Matrix Element .
+svgdtd-DTD.1.32	REQUIRED	--> <!ENTITY % SVG.feComposite.extra.content "" > <!ENTITY % SVG.feComposite.element "INCLUDE" > <![%SVG.feComposite.element;[ <!ENTITY % SVG.feComposite.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feComposite.extra.content; )*" > <!ELEMENT %SVG.feComposite.qname; %SVG.feComposite.content; > <!-- end of SVG.feComposite.element -->]]> <!ENTITY % SVG.feComposite.attlist "INCLUDE" > <![%SVG.feComposite.attlist;[ <!ATTLIST %SVG.feComposite.qname; %SVG.Core.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.FilterPrimitiveWithIn.attrib; in2 CDATA #REQUIRED operator ( over | in | out | atop | xor | arithmetic ) 'over' k1 %Number.datatype; #IMPLIED k2 %Number.datatype; #IMPLIED k3 %Number.datatype; #IMPLIED k4 %Number.datatype; #IMPLIED > <!-- end of SVG.feComposite.attlist -->]]> <!-- feConvolveMatrix: Filter Effect Convolve Matrix Element --> <!ENTITY % SVG.feConvolveMatrix.extra.content "" > <!ENTITY % SVG.feConvolveMatrix.element "INCLUDE" > <![%SVG.feConvolveMatrix.element;[ <!ENTITY % SVG.feConvolveMatrix.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feConvolveMatrix.extra.content; )*" > <!ELEMENT %SVG.feConvolveMatrix.qname; %SVG.feConvolveMatrix.content; > <!-- end of SVG.feConvolveMatrix.element -->]]> <!ENTITY % SVG.feConvolveMatrix.attlist "INCLUDE" > <![%SVG.feConvolveMatrix.attlist;[ <!ATTLIST %SVG.feConvolveMatrix.qname; %SVG.Core.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.FilterPrimitiveWithIn.attrib; order %NumberOptionalNumber.datatype; #IMPLIED kernelMatrix CDATA #REQUIRED divisor %Number.datatype; #IMPLIED bias %Number.datatype; #IMPLIED targetX %Integer.datatype; #IMPLIED targetY %Integer.datatype; #IMPLIED edgeMode ( duplicate | wrap | none ) 'duplicate' kernelUnitLength %NumberOptionalNumber.datatype; #IMPLIED preserveAlpha %Boolean.datatype; #IMPLIED > <!-- end of SVG.feConvolveMatrix.attlist -->]]> <!-- feDiffuseLighting: Filter Effect Diffuse Lighting Element --> <!ENTITY % SVG.feDiffuseLighting.extra.content "" > <!ENTITY % SVG.feDiffuseLighting.element "INCLUDE" > <![%SVG.feDiffuseLighting.element;[ <!ENTITY % SVG.feDiffuseLighting.content "(( %SVG.feDistantLight.qname; | %SVG.fePointLight.qname; | %SVG.feSpotLight.qname; ), ( %SVG.animate.qname; | %SVG.set.qname; | %SVG.animateColor.qname; %SVG.feDiffuseLighting.extra.content; )*)" > <!ELEMENT %SVG.feDiffuseLighting.qname; %SVG.feDiffuseLighting.content; > <!-- end of SVG.feDiffuseLighting.element -->]]> <!ENTITY % SVG.feDiffuseLighting.attlist "INCLUDE" > <![%SVG.feDiffuseLighting.attlist;[ <!ATTLIST %SVG.feDiffuseLighting.qname; %SVG.Core.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.FilterPrimitiveWithIn.attrib; surfaceScale %Number.datatype; #IMPLIED diffuseConstant %Number.datatype; #IMPLIED kernelUnitLength %NumberOptionalNumber.datatype; #IMPLIED > <!-- end of SVG.feDiffuseLighting.attlist -->]]> <!-- feDisplacementMap: Filter Effect Displacement Map Element --> <!ENTITY % SVG.feDisplacementMap.extra.content "" > <!ENTITY % SVG.feDisplacementMap.element "INCLUDE" > <![%SVG.feDisplacementMap.element;[ <!ENTITY % SVG.feDisplacementMap.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feDisplacementMap.extra.content; )*" > <!ELEMENT %SVG.feDisplacementMap.qname; %SVG.feDisplacementMap.content; > <!-- end of SVG.feDisplacementMap.element -->]]> <!ENTITY % SVG.feDisplacementMap.attlist "INCLUDE" > <![%SVG.feDisplacementMap.attlist;[ <!ATTLIST %SVG.feDisplacementMap.qname; %SVG.Core.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.FilterPrimitiveWithIn.attrib; in2 CDATA #REQUIRED scale %Number.datatype; #IMPLIED xChannelSelector ( R | G | B | A ) 'A' yChannelSelector ( R | G | B | A ) 'A' > <!-- end of SVG.feDisplacementMap.attlist -->]]> <!-- feFlood: Filter Effect Flood Element ..............
+svgdtd-DTD.1.32	REQUIRED	--> <!ENTITY % SVG.feFuncR.extra.content "" > <!ENTITY % SVG.feFuncR.element "INCLUDE" > <![%SVG.feFuncR.element;[ <!ENTITY % SVG.feFuncR.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feFuncR.extra.content; )*" > <!ELEMENT %SVG.feFuncR.qname; %SVG.feFuncR.content; > <!-- end of SVG.feFuncR.element -->]]> <!ENTITY % SVG.feFuncR.attlist "INCLUDE" > <![%SVG.feFuncR.attlist;[ <!ATTLIST %SVG.feFuncR.qname; %SVG.Core.attrib; type ( identity | table | discrete | linear | gamma ) #REQUIRED tableValues CDATA #IMPLIED slope %Number.datatype; #IMPLIED intercept %Number.datatype; #IMPLIED amplitude %Number.datatype; #IMPLIED exponent %Number.datatype; #IMPLIED offset %Number.datatype; #IMPLIED > <!-- end of SVG.feFuncR.attlist -->]]> <!-- feFuncG: Filter Effect Function Green Element .....
+svgdtd-DTD.1.32	REQUIRED	--> <!ENTITY % SVG.feFuncG.extra.content "" > <!ENTITY % SVG.feFuncG.element "INCLUDE" > <![%SVG.feFuncG.element;[ <!ENTITY % SVG.feFuncG.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feFuncG.extra.content; )*" > <!ELEMENT %SVG.feFuncG.qname; %SVG.feFuncG.content; > <!-- end of SVG.feFuncG.element -->]]> <!ENTITY % SVG.feFuncG.attlist "INCLUDE" > <![%SVG.feFuncG.attlist;[ <!ATTLIST %SVG.feFuncG.qname; %SVG.Core.attrib; type ( identity | table | discrete | linear | gamma ) #REQUIRED tableValues CDATA #IMPLIED slope %Number.datatype; #IMPLIED intercept %Number.datatype; #IMPLIED amplitude %Number.datatype; #IMPLIED exponent %Number.datatype; #IMPLIED offset %Number.datatype; #IMPLIED > <!-- end of SVG.feFuncG.attlist -->]]> <!-- feFuncB: Filter Effect Function Blue Element ......
+svgdtd-DTD.1.32	REQUIRED	--> <!ENTITY % SVG.feFuncB.extra.content "" > <!ENTITY % SVG.feFuncB.element "INCLUDE" > <![%SVG.feFuncB.element;[ <!ENTITY % SVG.feFuncB.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feFuncB.extra.content; )*" > <!ELEMENT %SVG.feFuncB.qname; %SVG.feFuncB.content; > <!-- end of SVG.feFuncB.element -->]]> <!ENTITY % SVG.feFuncB.attlist "INCLUDE" > <![%SVG.feFuncB.attlist;[ <!ATTLIST %SVG.feFuncB.qname; %SVG.Core.attrib; type ( identity | table | discrete | linear | gamma ) #REQUIRED tableValues CDATA #IMPLIED slope %Number.datatype; #IMPLIED intercept %Number.datatype; #IMPLIED amplitude %Number.datatype; #IMPLIED exponent %Number.datatype; #IMPLIED offset %Number.datatype; #IMPLIED > <!-- end of SVG.feFuncB.attlist -->]]> <!-- feFuncA: Filter Effect Function Alpha Element .....
+svgdtd-DTD.1.32	REQUIRED	--> <!ENTITY % SVG.feFuncA.extra.content "" > <!ENTITY % SVG.feFuncA.element "INCLUDE" > <![%SVG.feFuncA.element;[ <!ENTITY % SVG.feFuncA.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feFuncA.extra.content; )*" > <!ELEMENT %SVG.feFuncA.qname; %SVG.feFuncA.content; > <!-- end of SVG.feFuncA.element -->]]> <!ENTITY % SVG.feFuncA.attlist "INCLUDE" > <![%SVG.feFuncA.attlist;[ <!ATTLIST %SVG.feFuncA.qname; %SVG.Core.attrib; type ( identity | table | discrete | linear | gamma ) #REQUIRED tableValues CDATA #IMPLIED slope %Number.datatype; #IMPLIED intercept %Number.datatype; #IMPLIED amplitude %Number.datatype; #IMPLIED exponent %Number.datatype; #IMPLIED offset %Number.datatype; #IMPLIED > <!-- end of SVG.feFuncA.attlist -->]]> <!-- end of svg-filter.mod -->
+svgdtd-DTD.1.33	REQUIRED	--> <!ENTITY % SVG.feBlend.extra.content "" > <!ENTITY % SVG.feBlend.element "INCLUDE" > <![%SVG.feBlend.element;[ <!ENTITY % SVG.feBlend.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feBlend.extra.content; )*" > <!ELEMENT %SVG.feBlend.qname; %SVG.feBlend.content; > <!-- end of SVG.feBlend.element -->]]> <!ENTITY % SVG.feBlend.attlist "INCLUDE" > <![%SVG.feBlend.attlist;[ <!ATTLIST %SVG.feBlend.qname; %SVG.Core.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.FilterPrimitiveWithIn.attrib; in2 CDATA #REQUIRED mode ( normal | multiply | screen | darken | lighten ) 'normal' > <!-- end of SVG.feBlend.attlist -->]]> <!-- feColorMatrix: Filter Effect Color Matrix Element .
+svgdtd-DTD.1.33	REQUIRED	--> <!ENTITY % SVG.feComposite.extra.content "" > <!ENTITY % SVG.feComposite.element "INCLUDE" > <![%SVG.feComposite.element;[ <!ENTITY % SVG.feComposite.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feComposite.extra.content; )*" > <!ELEMENT %SVG.feComposite.qname; %SVG.feComposite.content; > <!-- end of SVG.feComposite.element -->]]> <!ENTITY % SVG.feComposite.attlist "INCLUDE" > <![%SVG.feComposite.attlist;[ <!ATTLIST %SVG.feComposite.qname; %SVG.Core.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.FilterPrimitiveWithIn.attrib; in2 CDATA #REQUIRED operator ( over | in | out | atop | xor | arithmetic ) 'over' k1 %Number.datatype; #IMPLIED k2 %Number.datatype; #IMPLIED k3 %Number.datatype; #IMPLIED k4 %Number.datatype; #IMPLIED > <!-- end of SVG.feComposite.attlist -->]]> <!-- feFlood: Filter Effect Flood Element ..............
+svgdtd-DTD.1.33	REQUIRED	--> <!ENTITY % SVG.feFuncR.extra.content "" > <!ENTITY % SVG.feFuncR.element "INCLUDE" > <![%SVG.feFuncR.element;[ <!ENTITY % SVG.feFuncR.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feFuncR.extra.content; )*" > <!ELEMENT %SVG.feFuncR.qname; %SVG.feFuncR.content; > <!-- end of SVG.feFuncR.element -->]]> <!ENTITY % SVG.feFuncR.attlist "INCLUDE" > <![%SVG.feFuncR.attlist;[ <!ATTLIST %SVG.feFuncR.qname; %SVG.Core.attrib; type ( identity | table | discrete | linear | gamma ) #REQUIRED tableValues CDATA #IMPLIED slope %Number.datatype; #IMPLIED intercept %Number.datatype; #IMPLIED amplitude %Number.datatype; #IMPLIED exponent %Number.datatype; #IMPLIED offset %Number.datatype; #IMPLIED > <!-- end of SVG.feFuncR.attlist -->]]> <!-- feFuncG: Filter Effect Function Green Element .....
+svgdtd-DTD.1.33	REQUIRED	--> <!ENTITY % SVG.feFuncG.extra.content "" > <!ENTITY % SVG.feFuncG.element "INCLUDE" > <![%SVG.feFuncG.element;[ <!ENTITY % SVG.feFuncG.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feFuncG.extra.content; )*" > <!ELEMENT %SVG.feFuncG.qname; %SVG.feFuncG.content; > <!-- end of SVG.feFuncG.element -->]]> <!ENTITY % SVG.feFuncG.attlist "INCLUDE" > <![%SVG.feFuncG.attlist;[ <!ATTLIST %SVG.feFuncG.qname; %SVG.Core.attrib; type ( identity | table | discrete | linear | gamma ) #REQUIRED tableValues CDATA #IMPLIED slope %Number.datatype; #IMPLIED intercept %Number.datatype; #IMPLIED amplitude %Number.datatype; #IMPLIED exponent %Number.datatype; #IMPLIED offset %Number.datatype; #IMPLIED > <!-- end of SVG.feFuncG.attlist -->]]> <!-- feFuncB: Filter Effect Function Blue Element ......
+svgdtd-DTD.1.33	REQUIRED	--> <!ENTITY % SVG.feFuncB.extra.content "" > <!ENTITY % SVG.feFuncB.element "INCLUDE" > <![%SVG.feFuncB.element;[ <!ENTITY % SVG.feFuncB.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feFuncB.extra.content; )*" > <!ELEMENT %SVG.feFuncB.qname; %SVG.feFuncB.content; > <!-- end of SVG.feFuncB.element -->]]> <!ENTITY % SVG.feFuncB.attlist "INCLUDE" > <![%SVG.feFuncB.attlist;[ <!ATTLIST %SVG.feFuncB.qname; %SVG.Core.attrib; type ( identity | table | discrete | linear | gamma ) #REQUIRED tableValues CDATA #IMPLIED slope %Number.datatype; #IMPLIED intercept %Number.datatype; #IMPLIED amplitude %Number.datatype; #IMPLIED exponent %Number.datatype; #IMPLIED offset %Number.datatype; #IMPLIED > <!-- end of SVG.feFuncB.attlist -->]]> <!-- feFuncA: Filter Effect Function Alpha Element .....
+svgdtd-DTD.1.33	REQUIRED	--> <!ENTITY % SVG.feFuncA.extra.content "" > <!ENTITY % SVG.feFuncA.element "INCLUDE" > <![%SVG.feFuncA.element;[ <!ENTITY % SVG.feFuncA.content "( %SVG.animate.qname; | %SVG.set.qname; %SVG.feFuncA.extra.content; )*" > <!ELEMENT %SVG.feFuncA.qname; %SVG.feFuncA.content; > <!-- end of SVG.feFuncA.element -->]]> <!ENTITY % SVG.feFuncA.attlist "INCLUDE" > <![%SVG.feFuncA.attlist;[ <!ATTLIST %SVG.feFuncA.qname; %SVG.Core.attrib; type ( identity | table | discrete | linear | gamma ) #REQUIRED tableValues CDATA #IMPLIED slope %Number.datatype; #IMPLIED intercept %Number.datatype; #IMPLIED amplitude %Number.datatype; #IMPLIED exponent %Number.datatype; #IMPLIED offset %Number.datatype; #IMPLIED > <!-- end of SVG.feFuncA.attlist -->]]> <!-- end of svg-basic-filter.mod -->
+svgdtd-DTD.1.37	REQUIRED	--> <!ENTITY % SVG.script.extra.content "" > <!ENTITY % SVG.script.element "INCLUDE" > <![%SVG.script.element;[ <!ENTITY % SVG.script.content "( #PCDATA %SVG.script.extra.content; )*" > <!ELEMENT %SVG.script.qname; %SVG.script.content; > <!-- end of SVG.script.element -->]]> <!ENTITY % SVG.script.attlist "INCLUDE" > <![%SVG.script.attlist;[ <!ATTLIST %SVG.script.qname; %SVG.Core.attrib; %SVG.XLink.attrib; %SVG.External.attrib; type %ContentType.datatype; #REQUIRED > <!-- end of SVG.script.attlist -->]]> <!-- end of svg-script.mod -->
+svgdtd-DTD.1.38	REQUIRED	--> <!ENTITY % SVG.AnimationAttribute.extra.attrib "" > <!ENTITY % SVG.AnimationAttribute.attrib "attributeName CDATA #REQUIRED attributeType CDATA #IMPLIED %SVG.AnimationAttribute.extra.attrib;" > <!-- SVG.AnimationTiming.attrib ........................
+svgdtd-DTD.1.39	REQUIRED	--> <!ENTITY % SVG.font.extra.content "" > <!ENTITY % SVG.font.element "INCLUDE" > <![%SVG.font.element;[ <!ENTITY % SVG.font.content "( %SVG.Description.class; | %SVG.font-face.qname; | %SVG.missing-glyph.qname; | %SVG.glyph.qname; | %SVG.hkern.qname; | %SVG.vkern.qname; %SVG.font.extra.content; )*" > <!ELEMENT %SVG.font.qname; %SVG.font.content; > <!-- end of SVG.font.element -->]]> <!ENTITY % SVG.font.attlist "INCLUDE" > <![%SVG.font.attlist;[ <!ATTLIST %SVG.font.qname; %SVG.Core.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.External.attrib; horiz-origin-x %Number.datatype; #IMPLIED horiz-origin-y %Number.datatype; #IMPLIED horiz-adv-x %Number.datatype; #REQUIRED vert-origin-x %Number.datatype; #IMPLIED vert-origin-y %Number.datatype; #IMPLIED vert-adv-y %Number.datatype; #IMPLIED > <!-- end of SVG.font.attlist -->]]> <!-- font-face: Font Face Element ......................
+svgdtd-DTD.1.39	REQUIRED	--> <!ENTITY % SVG.hkern.element "INCLUDE" > <![%SVG.hkern.element;[ <!ENTITY % SVG.hkern.content "EMPTY" > <!ELEMENT %SVG.hkern.qname; %SVG.hkern.content; > <!-- end of SVG.hkern.element -->]]> <!ENTITY % SVG.hkern.attlist "INCLUDE" > <![%SVG.hkern.attlist;[ <!ATTLIST %SVG.hkern.qname; %SVG.Core.attrib; u1 CDATA #IMPLIED g1 CDATA #IMPLIED u2 CDATA #IMPLIED g2 CDATA #IMPLIED k %Number.datatype; #REQUIRED > <!-- end of SVG.hkern.attlist -->]]> <!-- vkern: Vertical Kerning Element ...................
+svgdtd-DTD.1.39	REQUIRED	--> <!ENTITY % SVG.vkern.element "INCLUDE" > <![%SVG.vkern.element;[ <!ENTITY % SVG.vkern.content "EMPTY" > <!ELEMENT %SVG.vkern.qname; %SVG.vkern.content; > <!-- end of SVG.vkern.element -->]]> <!ENTITY % SVG.vkern.attlist "INCLUDE" > <![%SVG.vkern.attlist;[ <!ATTLIST %SVG.vkern.qname; %SVG.Core.attrib; u1 CDATA #IMPLIED g1 CDATA #IMPLIED u2 CDATA #IMPLIED g2 CDATA #IMPLIED k %Number.datatype; #REQUIRED > <!-- end of SVG.vkern.attlist -->]]> <!-- font-face-src: Font Face Source Element ...........
+svgdtd-DTD.1.40	REQUIRED	--> <!ENTITY % SVG.font.extra.content "" > <!ENTITY % SVG.font.element "INCLUDE" > <![%SVG.font.element;[ <!ENTITY % SVG.font.content "( %SVG.Description.class; | %SVG.font-face.qname; | %SVG.missing-glyph.qname; | %SVG.glyph.qname; | %SVG.hkern.qname; %SVG.font.extra.content; )*" > <!ELEMENT %SVG.font.qname; %SVG.font.content; > <!-- end of SVG.font.element -->]]> <!ENTITY % SVG.font.attlist "INCLUDE" > <![%SVG.font.attlist;[ <!ATTLIST %SVG.font.qname; %SVG.Core.attrib; %SVG.Style.attrib; %SVG.External.attrib; horiz-origin-x %Number.datatype; #IMPLIED horiz-adv-x %Number.datatype; #REQUIRED > <!-- end of SVG.font.attlist -->]]> <!-- font-face: Font Face Element ......................
+svgdtd-DTD.1.40	REQUIRED	--> <!ENTITY % SVG.hkern.element "INCLUDE" > <![%SVG.hkern.element;[ <!ENTITY % SVG.hkern.content "EMPTY" > <!ELEMENT %SVG.hkern.qname; %SVG.hkern.content; > <!-- end of SVG.hkern.element -->]]> <!ENTITY % SVG.hkern.attlist "INCLUDE" > <![%SVG.hkern.attlist;[ <!ATTLIST %SVG.hkern.qname; %SVG.Core.attrib; u1 CDATA #IMPLIED g1 CDATA #IMPLIED u2 CDATA #IMPLIED g2 CDATA #IMPLIED k %Number.datatype; #REQUIRED > <!-- end of SVG.hkern.attlist -->]]> <!-- font-face-src: Font Face Source Element ...........
+svgdtd-DTD.1.41	REQUIRED	--> <!ENTITY % SVG.foreignObject.extra.content "" > <!ENTITY % SVG.foreignObject.element "INCLUDE" > <![%SVG.foreignObject.element;[ <!ENTITY % SVG.foreignObject.content "( #PCDATA %SVG.foreignObject.extra.content; )*" > <!ELEMENT %SVG.foreignObject.qname; %SVG.foreignObject.content; > <!-- end of SVG.foreignObject.element -->]]> <!ENTITY % SVG.foreignObject.attlist "INCLUDE" > <![%SVG.foreignObject.attlist;[ <!ATTLIST %SVG.foreignObject.qname; %SVG.Core.attrib; %SVG.Conditional.attrib; %SVG.Style.attrib; %SVG.Presentation.attrib; %SVG.GraphicalEvents.attrib; %SVG.External.attrib; x %Coordinate.datatype; #IMPLIED y %Coordinate.datatype; #IMPLIED width %Length.datatype; #REQUIRED height %Length.datatype; #REQUIRED transform %TransformList.datatype; #IMPLIED > <!-- end of SVG.foreignObject.attlist -->]]> <!-- end of svg-extensibility.mod -->
