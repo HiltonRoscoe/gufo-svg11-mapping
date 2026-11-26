@@ -1,0 +1,15 @@
+@prefix svg11: <https://hiltonroscoe.com/ns/gufo/svg11#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/svg11#coverage> a owl:Ontology ;
+    dc:title "gUFO-SVG 1.1 mapping clause coverage"@en ;
+    rdfs:comment "One registry entry per manifest leaf. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+
+svg11:Coverage-svg2_5_11_5 a cov:ClauseCoverage ;
+    cov:clauseNumber "svg2:5.11.5" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "This leaf is only an SVG 2 construct with no 1.1 delta. Section 5.11.5 of Scalable Vector Graphics (SVG) 2, W3C Candidate Recommendation Snapshot, 6 October 2026, introduces the tabindex attribute. Scalable Vector Graphics (SVG) 1.1 (Second Edition), 16 August 2011, has no tabindex attribute. The owner https://hiltonroscoe.com/ns/gufo/svg2# declares no class for it, so this mapping does not declare one." ;
+    rdfs:label "svg2:5.11.5 coverage"@en .

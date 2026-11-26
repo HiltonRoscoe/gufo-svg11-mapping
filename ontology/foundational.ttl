@@ -1,0 +1,61 @@
+@prefix svg11: <https://hiltonroscoe.com/ns/gufo/svg11#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/svg11#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-SVG 1.1 mapping spine"@en ;
+    rdfs:comment """
+        Mapping of Scalable Vector Graphics (SVG) 1.1 (Second Edition),
+        W3C Recommendation, 16 August 2011, onto gufo-svg2. This is not a
+        second SVG language. The pinned copy is references/REC-SVG11-20110816.html.
+        No domain class is declared. No axiom is stated.
+
+        Edition test, before any axiom. The cited edition is the bibliographic
+        entry: "Scalable Vector Graphics (SVG) 1.1 (Second Edition), W3C
+        Recommendation, 16 August 2011". The modeled edition is the string in
+        the spine comment of https://hiltonroscoe.com/ns/gufo/svg2# at
+        6d6dc5b555cc02943a9701128618585da5e29e6b: "Scalable Vector Graphics
+        (SVG) 2, W3C Candidate Recommendation Snapshot, 6 October 2026".
+        The strings do not name the same edition or the same date. The entry
+        is not an implementation-defined alternative. Same edition would be an
+        import only when no owner axiom is false. These are not the same
+        edition. This module does not owl:import
+        https://hiltonroscoe.com/ns/gufo/svg2#. It does not subclass an SVG 2 class.
+
+        gufo-svg2 at that commit declares no domain class, so it states no
+        owner axiom. This mapping does not re-own SVG 2 classes and does not
+        declare them in this namespace.
+
+        Stop at clause 1.3 (intro-NamespaceAndDTDIdentifiers). That clause
+        states a public identifier and a system identifier for an SVG 1.1 DTD.
+        SVG 2 appendix K.2.1 removes references to the SVG DTD, and K.2.27
+        removes the DTD appendix, so that 1.1 statement is false of an SVG 2
+        language class. No owner axiom names that fact. This module does not
+        import, does not subclass, does not declare a new class, and does not
+        state markup:alignsWith. The namespace name http://www.w3.org/2000/svg
+        is not that false axiom and is not given a class here.
+
+        This item owns no citation-graph IRIs. SVG 1.0 (4 September 2001),
+        this Second Edition, and SVG Tiny 1.2 (22 December 2008) roll up
+        under gufo-svg2. This module does not import
+        https://hiltonroscoe.com/ns/gufo/citation#.
+
+        The spine imports http://purl.org/nemo/gufo# and
+        https://hiltonroscoe.com/ns/gufo/markup# only.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        svg11:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+        Do not paste specification text.
+    """@en .
+
+svg11:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+# Shared coverage vocabulary. Declared here so this module is OWL 2 DL.
+# This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+cov:clauseNumber a owl:AnnotationProperty .
