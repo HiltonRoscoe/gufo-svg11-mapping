@@ -1,0 +1,6 @@
+{
+  "title": "gufo-svg11-mapping",
+  "modules": {
+    "foundational": "foundational.ttl"
+  }
+}
